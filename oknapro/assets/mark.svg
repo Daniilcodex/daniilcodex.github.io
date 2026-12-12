@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36">
+<defs><linearGradient id="glass" x1="0" x2="0.7" y1="0" y2="1"><stop stop-color="#57f7f4"/><stop offset="1" stop-color="#00b6c4"/></linearGradient></defs>
+<g fill="url(#glass)" transform="skewY(-5) translate(0 1)">
+<path d="M1 10Q1 2 10 2h6v15H1Z"/><path d="M19 2h16v9q0 6-7 6h-9Z"/>
+<path d="M1 26q0-6 7-6h8v14H1Z"/><path d="M19 20h16v6q0 8-9 8h-7Z"/>
+</g></svg>

@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bN+b2nSyxq4ZEKSER9HXoWIL9A5MCbeAhU+ccTR+28E='; style-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; worker-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GlamLife — глэмпинг у озера | Домики и купола для отдыха</title>
+    <script>'use strict';
+
+document.addEventListener('click', (event) => {
+  if (
+    !(event.target instanceof Element && event.target.closest('a.dc-back')) ||
+    event.defaultPrevented ||
+    event.button !== 0 ||
+    event.ctrlKey ||
+    event.metaKey ||
+    event.shiftKey ||
+    event.altKey
+  )
+    return;
+
+  // Skip in-page links within this demo, but never go back to an unrelated page.
+  const nav = window.navigation;
+  if (!nav?.currentEntry) return;
+  const entries = nav.entries();
+  for (let i = nav.currentEntry.index - 1; i >= 0; i--) {
+    const entry = entries[i];
+    if (!entry.url) return;
+    const url = new URL(entry.url);
+    if (url.origin !== location.origin) return;
+    if (url.pathname === location.pathname) continue;
+    if (url.pathname !== '/' && url.pathname !== '/index.html') return;
+
+    // Let the browser restore the original portfolio entry, including scroll position.
+    event.preventDefault();
+    nav.traverseTo(entry.key);
+    return;
+  }
+});
+</script>
+    <meta
+      name="description"
+      content="Выберите домик у лесного озера, посмотрите свободные даты и рассчитайте стоимость отдыха в GlamLife. Демо бронирования без оплаты и регистрации."
+    />
+    <link rel="canonical" href="https://daniilcodex.github.io/glamlife/" />
+    <meta name="theme-color" content="#10110d" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="GlamLife — глэмпинг для идеального отдыха" />
+    <meta property="og:url" content="https://daniilcodex.github.io/glamlife/" />
+    <meta
+      property="og:description"
+      content="Панорамные домики, прогулки по озеру и вечера у костра. Демонстрационный сайт глэмпинга."
+    />
+    <meta property="og:image" content="https://daniilcodex.github.io/glamlife/media/cover.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/glamlife/media/logo.svg" />
+    <link rel="preload" href="/glamlife/media/prata-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      href="/glamlife/media/manrope-cyrillic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/glamlife/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "GlamLife — глэмпинг у озера",
+        "url": "https://daniilcodex.github.io/glamlife/",
+        "inLanguage": "ru-RU",
+        "image": "https://daniilcodex.github.io/glamlife/media/cover.jpg",
+        "description": "Демонстрационный сайт глэмпинга с подбором домика и расчётом стоимости поездки."
+      }
+    </script>
+    <script defer src="/glamlife/app.js"></script>
+  </head>
+  <body id="top">
+    <main>
+      <section class="hero">
+        <div class="landscape" aria-hidden="true">
+          <picture
+            ><source media="(max-width:760px)" srcset="/glamlife/media/evening-sm.webp" />
+            <img alt="" fetchpriority="high" src="/glamlife/media/evening.webp" /></picture
+          ><picture
+            ><source media="(max-width:760px)" srcset="/glamlife/media/night-sm.webp" />
+            <img alt="" fetchpriority="low" src="/glamlife/media/night.webp" /></picture
+          ><picture
+            ><source media="(max-width:760px)" srcset="/glamlife/media/morning-sm.webp" />
+            <img alt="" fetchpriority="low" src="/glamlife/media/morning.webp" /></picture
+          ><picture
+            ><source media="(max-width:760px)" srcset="/glamlife/media/day-sm.webp" />
+            <img alt="" fetchpriority="low" src="/glamlife/media/day.webp"
+          /></picture>
+        </div>
+        <div class="wrap">
+          <header>
+            <a class="brand" href="#top"
+              ><img width="40" height="40" alt="" src="/glamlife/media/logo.svg" />GlamLife</a
+            >
+            <nav>
+              <a href="#houses">Домики</a><button data-act="places" class="">Локации</button
+              ><a href="#activities">Активности</a><button data-act="packs" class="">Пакеты</button
+              ><a href="#reviews">Отзывы</a><button data-act="contacts" class="">Контакты</button>
+            </nav>
+            <button data-act="contacts" class="phone">
+              <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#phone" /></svg>+7 (999) 123-45-67</button
+            ><button data-act="book" class="gold">
+              Забронировать<svg aria-hidden="true">
+                <use href="/glamlife/media/icons.svg#arrow-right" />
+              </svg></button
+            ><button data-act="menu" class="menu" aria-label="Меню">
+              <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#menu" /></svg>
+            </button>
+          </header>
+          <div class="overview">
+            <div class="intro">
+              <span class="badge"
+                ><svg aria-hidden="true"><use href="/glamlife/media/icons.svg#leaf" /></svg> Премиальный отдых
+                на природе</span
+              >
+              <h1>Глэмпинг <br />для идеального <br /><em>отдыха</em></h1>
+              <p>Природа. Комфорт. Эмоции.</p>
+              <div class="row">
+                <button data-act="book" class="gold">
+                  Забронировать отдых<svg aria-hidden="true">
+                    <use href="/glamlife/media/icons.svg#arrow-right" />
+                  </svg></button
+                ><button data-act="video" class="watch">
+                  <span class="circle"
+                    ><svg aria-hidden="true"><use href="/glamlife/media/icons.svg#play" /></svg></span
+                  >Смотреть видео
+                </button>
+              </div>
+              <div class="time" role="group" aria-label="Время суток">
+                <button data-act="scene0" class="" aria-label="Вечер">
+                  <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#sunset" /></svg></button
+                ><button data-act="scene1" class="" aria-label="Ночь">
+                  <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#moon-star" /></svg></button
+                ><button data-act="scene2" class="" aria-label="Утро">
+                  <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#sunrise" /></svg></button
+                ><button data-act="scene3" class="" aria-label="День">
+                  <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#sun" /></svg></button
+                ><button data-act="pause" class="" aria-label="Приостановить смену времени суток">
+                  <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#pause" /></svg>
+                </button>
+              </div>
+            </div>
+            <aside class="calendar glass">
+              <h2>Свободные даты</h2>
+              <div id="dates" aria-live="polite">Загружаем календарь…</div>
+            </aside>
+            <div class="facts glass">
+              <button data-act="rooms" class="">
+                <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#tree-pine" /></svg
+                ><span><strong>Уютные</strong>домики</span></button
+              ><button data-act="places" class="">
+                <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#map-pin" /></svg
+                ><span><strong>Живописные</strong>локации</span></button
+              ><button data-act="reviews" class="">
+                <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#star" /></svg
+                ><span><strong>4.9</strong>рейтинг гостей</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="about">
+        <div class="wrap">
+          <div class="gallery">
+            <button data-act="video" class="" aria-label="Видео о глэмпинге">
+              <img src="/glamlife/media/room.webp" alt="Спальня с панорамными окнами" /><span class="circle"
+                ><svg aria-hidden="true"><use href="/glamlife/media/icons.svg#play" /></svg
+              ></span></button
+            ><button data-act="photo1" class="">
+              <img src="/glamlife/media/lake.webp" alt="На сапборде по озеру" /></button
+            ><button data-act="photo2" class="">
+              <img src="/glamlife/media/fire.webp" alt="Вечер у костра" />
+            </button>
+          </div>
+          <div class="story">
+            <span class="tag">О нас</span>
+            <h2>Погрузитесь <br />в атмосферу <br /><em>гармонии</em></h2>
+            <p>
+              Утром откройте окна навстречу сосновому лесу. Днём отправляйтесь на озеро, а вечером соберитесь
+              у костра под звёздами.
+            </p>
+            <button data-act="about" class="gold">
+              Узнать больше<svg aria-hidden="true"><use href="/glamlife/media/icons.svg#arrow-right" /></svg>
+            </button>
+          </div>
+          <div class="perks">
+            <button data-act="perk0" class="">
+              <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#leaf" /></svg>Комфортные домики
+              <br />с панорамными окнами</button
+            ><button data-act="perk1" class="">
+              <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#tree-pine" /></svg>Экологически
+              чистая <br />локация</button
+            ><button data-act="perk2" class="">
+              <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#heart" /></svg>Забота о каждом
+              госте</button
+            ><button data-act="perk3" class="">
+              <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#gem" /></svg>Высокий уровень
+              сервиса
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="houses">
+        <div class="wrap">
+          <div class="label">
+            <span class="tag">Проживание</span>
+            <h2>
+              Выберите <br />свой <em>формат <br />отдыха</em>
+            </h2>
+            <p>Домики для двоих, семейный коттедж и купол у воды.</p>
+            <button data-act="rooms" class="gold">
+              Посмотреть все<svg aria-hidden="true"><use href="/glamlife/media/icons.svg#arrow-right" /></svg>
+            </button>
+          </div>
+          <div class="carousel">
+            <div class="cards">
+              <button data-act="room0" class="">
+                <img src="/glamlife/media/pine.webp" alt="" /><span>Стандартный домик <br />от 6 900 ₽</span
+                ><i class="circle"
+                  ><svg aria-hidden="true"><use href="/glamlife/media/icons.svg#arrow-right" /></svg
+                ></i></button
+              ><button data-act="room1" class="">
+                <img src="/glamlife/media/family.webp" alt="" /><span>Семейный домик <br />от 9 900 ₽</span
+                ><i class="circle"
+                  ><svg aria-hidden="true"><use href="/glamlife/media/icons.svg#arrow-right" /></svg
+                ></i></button
+              ><button data-act="room2" class="">
+                <img src="/glamlife/media/dome.webp" alt="" /><span>Делюкс-купол <br />от 12 900 ₽</span
+                ><i class="circle"
+                  ><svg aria-hidden="true"><use href="/glamlife/media/icons.svg#arrow-right" /></svg
+                ></i>
+              </button>
+            </div>
+            <div class="slider">
+              <button data-act="prev" class="" aria-label="Предыдущий домик">
+                <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#chevron-left" /></svg></button
+              ><button data-act="slide0" class="dot" aria-label="Вариант 1"></button
+              ><button data-act="slide1" class="dot" aria-label="Вариант 2"></button
+              ><button data-act="slide2" class="dot" aria-label="Вариант 3"></button
+              ><button data-act="next" class="" aria-label="Следующий домик">
+                <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#chevron-right" /></svg>
+              </button>
+            </div>
+          </div>
+          <div id="activities">
+            <div class="label">
+              <span class="tag">Активности</span>
+              <h2>Больше, чем <br />просто отдых</h2>
+              <p>Проведите время активно и с удовольствием.</p>
+              <button data-act="active" class="gold">
+                Все активности<svg aria-hidden="true">
+                  <use href="/glamlife/media/icons.svg#arrow-right" />
+                </svg>
+              </button>
+            </div>
+            <div class="grid">
+              <button data-act="sport0" class="">
+                <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#waves" /></svg>Сапборды</button
+              ><button data-act="sport1" class="">
+                <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#footprints" /></svg
+                >Походы</button
+              ><button data-act="sport2" class="">
+                <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#bike" /></svg>Велотуры</button
+              ><button data-act="sport3" class="">
+                <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#camera" /></svg>Фототуры</button
+              ><button data-act="sport4" class="">
+                <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#fish" /></svg>Рыбалка</button
+              ><button data-act="sport5" class="">
+                <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#flame-kindling" /></svg>Костёр
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="reviews">
+        <div class="wrap">
+          <div class="label">
+            <span class="tag">Отзывы</span>
+            <h2>Что говорят <br /><em>наши гости</em></h2>
+            <p>Впечатления от отдыха в GlamLife</p>
+            <button data-act="reviews" class="gold">
+              Читать все отзывы<svg aria-hidden="true">
+                <use href="/glamlife/media/icons.svg#arrow-right" />
+              </svg>
+            </button>
+          </div>
+          <div class="quotes">
+            <article>
+              <img src="/glamlife/media/guest0.webp" alt="" /><strong>Анна Петрова</strong
+              ><span aria-label="5 звёзд">★★★★★</span>
+              <p>«Проснулась от пения птиц. Из кровати видно, как над водой поднимается туман.»</p>
+            </article>
+            <article>
+              <img src="/glamlife/media/guest1.webp" alt="" /><strong>Иван Смирнов</strong
+              ><span aria-label="5 звёзд">★★★★★</span>
+              <p>«Взяли сапы на закате и проплыли вдоль всего берега. Обязательно вернёмся!»</p>
+            </article>
+            <article>
+              <img src="/glamlife/media/guest2.webp" alt="" /><strong>Мария Кузнецова</strong
+              ><span aria-label="5 звёзд">★★★★★</span>
+              <p>«Ужинали на террасе, а потом до полуночи сидели у костра. Дети в восторге!»</p>
+            </article>
+          </div>
+          <div class="cta">
+            <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#sparkles" /></svg>
+            <h2>Готовы к отдыху?</h2>
+            <p>Выберите домик и даты <br />для своей поездки.</p>
+            <div class="row">
+              <button data-act="book" class="gold">
+                Забронировать<svg aria-hidden="true">
+                  <use href="/glamlife/media/icons.svg#arrow-right" />
+                </svg></button
+              ><button data-act="save" class="circle" aria-label="Сохранить поездку">
+                <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#heart" /></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="foot">
+          <a class="brand" href="#top"
+            ><img width="40" height="40" alt="" src="/glamlife/media/logo.svg" />GlamLife</a
+          >
+          <nav>
+            <a href="#houses">Домики</a><button data-act="places" class="">Локации</button
+            ><a href="#activities">Активности</a><button data-act="packs" class="">Пакеты</button
+            ><a href="#reviews">Отзывы</a><button data-act="contacts" class="">Контакты</button>
+          </nav>
+          <div class="row">
+            <button data-act="share" class="circle" aria-label="Поделиться">
+              <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#share-2" /></svg></button
+            ><button data-act="photos" class="circle" aria-label="Фотографии">
+              <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#images" /></svg></button
+            ><button data-act="video" class="circle" aria-label="Видео">
+              <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#play" /></svg>
+            </button>
+          </div>
+          <button data-act="contacts" class="phone">
+            <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#phone" /></svg>+7 (999) 123-45-67
+          </button>
+        </div>
+        <div class="legal">
+          <span>© 2026 GlamLife · Демонстрационный сайт</span
+          ><button data-act="privacy" class="">Политика конфиденциальности</button
+          ><button data-act="terms" class="">Пользовательское соглашение</button>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-labelledby="modal-title">
+      <button data-act="close" class="circle close" aria-label="Закрыть">
+        <svg aria-hidden="true"><use href="/glamlife/media/icons.svg#x" /></svg>
+      </button>
+      <div id="content"></div>
+    </dialog>
+    <div class="toast" role="status"></div>
+  <a class="dc-back" href="/#projects">← Вернуться в портфолио Daniil Codex</a>
+</body>
+</html>

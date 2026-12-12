@@ -1,0 +1,12 @@
+# Daniil Codex
+
+> Портфолио веб-разработчика Даниила. Лендинги, многостраничные сайты и автоматизация. Условия и формат работы обсуждаются индивидуально.
+
+## Демонстрационные проекты
+
+- [ОкнаПро](https://daniilcodex.github.io/oknapro/)
+- [Логопед-дефектолог](https://daniilcodex.github.io/logoped/)
+- [THE BARBER](https://daniilcodex.github.io/barber/)
+- [Фотограф КАДР](https://daniilcodex.github.io/kadr/)
+- [Кафе Pause](https://daniilcodex.github.io/pause/)
+- [Глэмпинг GlamLife](https://daniilcodex.github.io/glamlife/)

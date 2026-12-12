@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bN+b2nSyxq4ZEKSER9HXoWIL9A5MCbeAhU+ccTR+28E='; style-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; worker-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Логопед-дефектолог · Развитие речи у детей</title>
+    <script>'use strict';
+
+document.addEventListener('click', (event) => {
+  if (
+    !(event.target instanceof Element && event.target.closest('a.dc-back')) ||
+    event.defaultPrevented ||
+    event.button !== 0 ||
+    event.ctrlKey ||
+    event.metaKey ||
+    event.shiftKey ||
+    event.altKey
+  )
+    return;
+
+  // Skip in-page links within this demo, but never go back to an unrelated page.
+  const nav = window.navigation;
+  if (!nav?.currentEntry) return;
+  const entries = nav.entries();
+  for (let i = nav.currentEntry.index - 1; i >= 0; i--) {
+    const entry = entries[i];
+    if (!entry.url) return;
+    const url = new URL(entry.url);
+    if (url.origin !== location.origin) return;
+    if (url.pathname === location.pathname) continue;
+    if (url.pathname !== '/' && url.pathname !== '/index.html') return;
+
+    // Let the browser restore the original portfolio entry, including scroll position.
+    event.preventDefault();
+    nav.traverseTo(entry.key);
+    return;
+  }
+});
+</script>
+    <meta
+      name="description"
+      content="Демонстрационный сайт детского логопеда-дефектолога. Направления работы, форматы занятий, расписание и пример записи."
+    />
+    <link rel="canonical" href="https://daniilcodex.github.io/logoped/" />
+    <meta property="og:url" content="https://daniilcodex.github.io/logoped/" />
+    <meta property="og:title" content="Логопед-дефектолог · Развитие речи у детей" />
+    <meta property="og:description" content="Демосайт специалиста с выбором формата занятий и интерактивным расписанием." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta name="theme-color" content="#f8f6f5" />
+    <meta property="og:image" content="https://daniilcodex.github.io/logoped/media/session-1706.webp" />
+    <script src="/logoped/init.js"></script>
+    <link rel="icon" href="media/logo.svg" />
+    <link rel="preload" href="media/cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="media/latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body id="home">
+    <header class="wrap">
+      <a href="#home" class="brand"
+        ><svg aria-hidden="true" class="icon i-brain"><use href="media/icons.svg#brain" /></svg
+        ><span>Логопед-дефектолог<small>Развитие речи · Коррекция · Поддержка</small></span></a
+      >
+      <nav id="links">
+        <a href="#home" class="active">Главная</a>
+        <a href="#services">Услуги</a>
+        <a href="#about">О занятиях</a>
+        <a href="#schedule">Расписание</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="tools">
+        <button class="round theme" aria-label="Включить тёмную тему">
+          <svg aria-hidden="true" class="icon i-moon"><use href="media/icons.svg#moon" /></svg
+          ><svg aria-hidden="true" class="icon i-sun"><use href="media/icons.svg#sun" /></svg>
+        </button>
+        <button class="btn primary" data-book>
+          <svg aria-hidden="true" class="icon i-calendar-days">
+            <use href="media/icons.svg#calendar-days" />
+          </svg>
+          Записаться
+          <svg aria-hidden="true" class="icon i-arrow-right">
+            <use href="media/icons.svg#arrow-right" />
+          </svg>
+        </button>
+        <button class="round menu" aria-expanded="false" aria-controls="links" aria-label="Меню">
+          <svg aria-hidden="true" class="icon i-menu"><use href="media/icons.svg#menu" /></svg
+          ><svg aria-hidden="true" class="icon i-x"><use href="media/icons.svg#x" /></svg>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="photo">
+          <img
+            src="media/session-1706.webp"
+            srcset="media/session-840.webp 840w, media/session-1706.webp 1706w"
+            sizes="(max-width:740px) 108vw, 61vw"
+            fetchpriority="high"
+            width="1706"
+            height="922"
+            alt="Логопед и мальчик улыбаются и показывают пальцами на щёки"
+          />
+          <button class="bubble" title="Попробуйте другой звук" aria-label="Р-Р-Р. Поменять звук">
+            <svg viewBox="0 0 170 115" aria-hidden="true">
+              <path
+                d="M37 91 Q68 104 104 91 C163 67 135 4 72 7 C11 8 -17 58 18 86 Q18 97 9 105 Q26 101 37 91Z M135 16 l6 -10 M146 27 l12 -9 M150 39 l15 -3"
+              /></svg
+            ><span aria-live="polite">Р-Р-Р</span>
+          </button>
+        </div>
+        <div class="intro">
+          <div class="tag">
+            <svg aria-hidden="true" class="icon i-sparkles"><use href="media/icons.svg#sparkles" /></svg>
+            Комплексная помощь в развитии речи и обучении
+          </div>
+          <div class="headline">
+            <h1>Логопед-<br />дефектолог</h1>
+            <svg aria-hidden="true" class="icon i-brain"><use href="media/icons.svg#brain" /></svg>
+          </div>
+          <p>
+            Диагностика, коррекция речи и развитие<br />
+            познавательных функций у детей
+          </p>
+          <div class="actions">
+            <button class="btn primary" data-book>
+              <svg aria-hidden="true" class="icon i-calendar-days">
+                <use href="media/icons.svg#calendar-days" />
+              </svg>
+              Записаться на консультацию
+              <svg aria-hidden="true" class="icon i-arrow-right">
+                <use href="media/icons.svg#arrow-right" />
+              </svg>
+            </button>
+            <button class="btn ghost" data-info="lesson">
+              <svg aria-hidden="true" class="icon i-circle-play">
+                <use href="media/icons.svg#circle-play" />
+              </svg>
+              <span>Как проходят <em>занятия</em></span>
+            </button>
+          </div>
+          <div class="benefits">
+            <button data-info="expert">
+              <svg aria-hidden="true" class="icon i-graduation-cap">
+                <use href="media/icons.svg#graduation-cap" /></svg
+              >Профессиональный<br />подход
+            </button>
+            <button data-info="personal">
+              <svg aria-hidden="true" class="icon i-shield-check">
+                <use href="media/icons.svg#shield-check" /></svg
+              >Индивидуальная<br />программа
+            </button>
+            <button data-info="support">
+              <svg aria-hidden="true" class="icon i-heart"><use href="media/icons.svg#heart" /></svg
+              >Поддержка<br />ребёнка и родителей
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="services wrap" id="services">
+        <h2 class="wave">Направления <br />работы</h2>
+        <button class="card" data-info="sounds">
+          <svg aria-hidden="true" class="icon i-message-circle-more">
+            <use href="media/icons.svg#message-circle-more" /></svg
+          ><span
+            ><strong>Коррекция<br />звукопроизношения</strong>Постановка и автоматизация звуков</span
+          >
+        </button>
+        <button class="card" data-info="speech">
+          <svg aria-hidden="true" class="icon i-brain"><use href="media/icons.svg#brain" /></svg
+          ><span><strong>Развитие речи</strong>Расширение словарного запаса, связная речь</span>
+        </button>
+        <button class="card" data-info="growth">
+          <svg aria-hidden="true" class="icon i-puzzle"><use href="media/icons.svg#puzzle" /></svg
+          ><span
+            ><strong>Коррекция<br />развития</strong>Внимание, память, мышление, восприятие</span
+          >
+        </button>
+        <button class="card" data-info="school">
+          <svg aria-hidden="true" class="icon i-book-open"><use href="media/icons.svg#book-open" /></svg
+          ><span
+            ><strong>Подготовка<br />к школе</strong>Развитие речевых и учебных навыков</span
+          >
+        </button>
+      </section>
+      <section id="about" class="details">
+        <button class="panel diagnosis" data-info="diagnosis">
+          <span class="heading"
+            ><svg aria-hidden="true" class="icon i-clipboard-list">
+              <use href="media/icons.svg#clipboard-list" /></svg
+            ><span
+              ><strong>Диагностика</strong>Комплексное обследование речи,<br />познавательных функций и
+              уровня развития</span
+            ></span
+          >
+          <span class="list"
+            ><span
+              ><svg aria-hidden="true" class="icon i-check"><use href="media/icons.svg#check" /></svg>
+              Определение текущего уровня</span
+            ><span
+              ><svg aria-hidden="true" class="icon i-check"><use href="media/icons.svg#check" /></svg>
+              Выявление трудностей</span
+            ><span
+              ><svg aria-hidden="true" class="icon i-check"><use href="media/icons.svg#check" /></svg>
+              Рекомендации и план работы</span
+            ></span
+          >
+        </button>
+        <div class="panel ages">
+          <div class="heading">
+            <svg aria-hidden="true" class="icon i-users-round">
+              <use href="media/icons.svg#users-round" />
+            </svg>
+            <div>
+              <h2>Возраст детей</h2>
+              Работаю с детьми от 2 до 12 лет
+            </div>
+          </div>
+          <div class="tiles">
+            <button data-info="early"><strong>2–3 года</strong>Раннее <br />развитие речи</button>
+            <button data-info="preschool">
+              <strong>4–6 лет</strong>Коррекция <br />и развитие речи
+            </button>
+            <button data-info="junior"><strong>7–9 лет</strong>Речевые <br />и учебные навыки</button>
+            <button data-info="senior">
+              <strong>10–12 лет</strong>Развитие речи, <br />помощь в учёбе
+            </button>
+          </div>
+        </div>
+        <div class="panel formats">
+          <div class="heading">
+            <svg aria-hidden="true" class="icon i-laptop"><use href="media/icons.svg#laptop" /></svg>
+            <h2>Формат занятий</h2>
+          </div>
+          <div class="tiles">
+            <button data-info="individual">
+              <svg aria-hidden="true" class="icon i-user-round">
+                <use href="media/icons.svg#user-round" /></svg
+              ><span><strong>Индивидуальные</strong>Занятия один на один<br />в темпе ребёнка</span>
+            </button>
+            <button data-info="group">
+              <svg aria-hidden="true" class="icon i-users-round">
+                <use href="media/icons.svg#users-round" /></svg
+              ><span
+                ><strong>Мини-группы<br />(2–4 ребёнка)</strong>Развитие общения<br />и речевых
+                навыков</span
+              >
+            </button>
+          </div>
+        </div>
+        <div class="panel schedule" id="schedule">
+          <div class="heading">
+            <svg aria-hidden="true" class="icon i-calendar-days">
+              <use href="media/icons.svg#calendar-days" />
+            </svg>
+            <div>
+              <h2>Расписание</h2>
+              Удобное время для занятий
+            </div>
+          </div>
+          <div class="week" aria-label="Открыть ближайшую дату"></div>
+          <button class="hours" data-book>
+            <svg aria-hidden="true" class="icon i-clock"><use href="media/icons.svg#clock" /></svg
+            ><span><strong>Время занятий</strong>с 09:00 до 20:00</span>
+          </button>
+        </div>
+      </section>
+      <section class="wrap banner">
+        <h2 class="wave">Почему это <br />эффективно?</h2>
+        <button data-info="methods">
+          <svg aria-hidden="true" class="icon i-layers"><use href="media/icons.svg#layers" /></svg>Научно
+          обоснованные<br />методики
+        </button>
+        <button data-info="system">
+          <svg aria-hidden="true" class="icon i-chart-no-axes-column-increasing">
+            <use href="media/icons.svg#chart-no-axes-column-increasing" /></svg
+          >Системный<br />подход
+        </button>
+        <button data-info="personal">
+          <svg aria-hidden="true" class="icon i-user-round">
+            <use href="media/icons.svg#user-round" /></svg
+          >Индивидуальный<br />план развития
+        </button>
+        <button data-info="friendly">
+          <svg aria-hidden="true" class="icon i-sprout"><use href="media/icons.svg#sprout" /></svg
+          >Доброжелательная<br />атмосфера
+        </button>
+        <button data-info="progress">
+          <svg aria-hidden="true" class="icon i-star"><use href="media/icons.svg#star" /></svg
+          >Заметный<br />результат
+        </button>
+      </section>
+      <section class="reviews" id="reviews">
+        <div class="review-heading">
+          <h2 class="wave">Отзывы <br />родителей</h2>
+          <div class="controls">
+            <button class="round" aria-label="Предыдущий отзыв" data-slide="-1">
+              <svg aria-hidden="true" class="icon i-chevron-left">
+                <use href="media/icons.svg#chevron-left" />
+              </svg></button
+            ><button class="round" aria-label="Следующий отзыв" data-slide="1">
+              <svg aria-hidden="true" class="icon i-chevron-right">
+                <use href="media/icons.svg#chevron-right" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="quotes" aria-live="polite"></div>
+      </section>
+      <section class="wrap contact" id="contacts">
+        <h2>
+          <svg aria-hidden="true" class="icon i-calendar-check">
+            <use href="media/icons.svg#calendar-check" />
+          </svg>
+          Запись <br />на занятия
+        </h2>
+        <div class="notice" id="privacy" role="status">
+          Демо-версия. Выберите время в календаре, чтобы попробовать запись.
+        </div>
+        <label
+          ><svg aria-hidden="true" class="icon i-user-round">
+            <use href="media/icons.svg#user-round" /></svg
+          ><input
+            id="name"
+            aria-describedby="privacy"
+            autocomplete="off"
+            placeholder="Ваше имя"
+            aria-label="Ваше имя для примера"
+            maxlength="40"
+        /></label>
+        <label
+          ><svg aria-hidden="true" class="icon i-phone"><use href="media/icons.svg#phone" /></svg
+          ><input
+            type="tel"
+            id="phone"
+            aria-describedby="privacy"
+            autocomplete="off"
+            placeholder="Телефон"
+            aria-label="Телефон для примера"
+            maxlength="20"
+        /></label>
+        <button class="btn mint" data-book>
+          Записаться
+          <svg aria-hidden="true" class="icon i-arrow-right">
+            <use href="media/icons.svg#arrow-right" />
+          </svg>
+        </button>
+      </section>
+    </main>
+    <footer>
+      <span>Демонстрационный сайт · Все отзывы вымышлены</span
+      ><button data-info="phone">
+        <svg aria-hidden="true" class="icon i-phone"><use href="media/icons.svg#phone" /></svg> +7 (000)
+        000-00-00
+      </button>
+    </footer>
+    <dialog aria-labelledby="modal-title">
+      <div class="sheet">
+        <button class="round close" aria-label="Закрыть">
+          <svg aria-hidden="true" class="icon i-x"><use href="media/icons.svg#x" /></svg>
+        </button>
+        <div class="content"></div>
+      </div>
+    </dialog>
+  <a class="dc-back" href="/#projects">← Вернуться в портфолио Daniil Codex</a>
+</body>
+</html>

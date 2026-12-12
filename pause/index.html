@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bN+b2nSyxq4ZEKSER9HXoWIL9A5MCbeAhU+ccTR+28E='; style-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; worker-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Кафе Pause — меню, цены и бронирование столика | Демо</title>
+    <script>'use strict';
+
+document.addEventListener('click', (event) => {
+  if (
+    !(event.target instanceof Element && event.target.closest('a.dc-back')) ||
+    event.defaultPrevented ||
+    event.button !== 0 ||
+    event.ctrlKey ||
+    event.metaKey ||
+    event.shiftKey ||
+    event.altKey
+  )
+    return;
+
+  // Skip in-page links within this demo, but never go back to an unrelated page.
+  const nav = window.navigation;
+  if (!nav?.currentEntry) return;
+  const entries = nav.entries();
+  for (let i = nav.currentEntry.index - 1; i >= 0; i--) {
+    const entry = entries[i];
+    if (!entry.url) return;
+    const url = new URL(entry.url);
+    if (url.origin !== location.origin) return;
+    if (url.pathname === location.pathname) continue;
+    if (url.pathname !== '/' && url.pathname !== '/index.html') return;
+
+    // Let the browser restore the original portfolio entry, including scroll position.
+    event.preventDefault();
+    nav.traverseTo(entry.key);
+    return;
+  }
+});
+</script>
+    <meta
+      name="description"
+      content="Загляните в кафе Pause, познакомьтесь с командой и выберите блюда авторской кухни. Демо-меню с ценами в рублях, пробный заказ и бронь без оплаты."
+    />
+    <link rel="canonical" href="https://daniilcodex.github.io/pause/" />
+    <meta name="theme-color" content="#100e0c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Pause — кафе авторской кухни" />
+    <meta property="og:description" content="Меню, команда и атмосфера Pause. Демонстрационный сайт кафе." />
+    <meta property="og:url" content="https://daniilcodex.github.io/pause/" />
+    <meta property="og:image" content="https://daniilcodex.github.io/pause/media/cover.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/pause/media/p.svg" type="image/svg+xml" />
+    <link rel="preload" href="/pause/media/cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/pause/media/latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/pause/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "url": "https://daniilcodex.github.io/pause/",
+        "inLanguage": "ru",
+        "name": "Кафе Pause — демо-меню",
+        "description": "Демонстрационная страница кафе с интерактивным меню и пробным оформлением заказа.",
+        "image": "https://daniilcodex.github.io/pause/media/cover.jpg"
+      }
+    </script>
+    <script defer src="/pause/catalog.js"></script>
+    <script defer src="/pause/app.js"></script>
+  </head>
+  <body id="home">
+    <header>
+      <div class="wrap bar">
+        <a class="logo" href="#home"><span>P</span>ause<small>café &amp; kitchen</small></a>
+        <nav>
+          <a href="#home">Главная</a><a href="#menu">Меню</a><a href="#about">О нас</a
+          ><a href="#team">Команда</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
+        </nav>
+        <div class="details">
+          <button data-do="contacts">
+            <svg aria-hidden="true"><use href="/pause/media/icons.svg#map-pin" /></svg>Таллинн, Нарва мнт 12</button
+          ><button data-do="contacts">
+            <svg aria-hidden="true"><use href="/pause/media/icons.svg#phone" /></svg>+372 555 44 77
+          </button>
+        </div>
+        <div class="tools">
+          <button class="square" data-do="search" aria-label="Поиск по меню">
+            <svg aria-hidden="true"><use href="/pause/media/icons.svg#search" /></svg>
+          </button>
+          <button class="square" data-do="cart" aria-label="Корзина, 0">
+            <svg aria-hidden="true"><use href="/pause/media/icons.svg#shopping-cart" /></svg><b id="badge">0</b>
+          </button>
+          <button class="square burger" data-do="nav" aria-label="Открыть навигацию">
+            <svg aria-hidden="true"><use href="/pause/media/icons.svg#menu" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <picture
+          ><source media="(max-width:680px)" srcset="/pause/media/hero-mobile.webp" />
+          <source media="(max-width:1440px)" srcset="/pause/media/hero-sm.webp" />
+          <img
+            src="/pause/media/hero.webp"
+            alt="Стейк со спаржей и томатами в зале Pause"
+            fetchpriority="high"
+            width="2172"
+            height="724"
+        /></picture>
+        <div class="wrap">
+          <p class="tag">Кафе Pause</p>
+          <h1>
+            Вкусные<br />моменты<br />в
+            <em
+              >Pause<svg aria-hidden="true" viewBox="0 0 160 14" preserveAspectRatio="none">
+                <path fill="currentColor" stroke="none" d="M1 13 Q56 -4 157 3 Q164 4 154 7 Q76 3 1 13" /></svg
+            ></em>
+          </h1>
+          <p class="sub">
+            Авторская кухня, свежие продукты<br />и уютная атмосфера для встреч,<br />отдыха и особых поводов.
+          </p>
+          <div class="actions">
+            <button class="btn" data-do="menu">
+              <svg aria-hidden="true"><use href="/pause/media/icons.svg#utensils" /></svg> Посмотреть меню
+              <svg aria-hidden="true"><use href="/pause/media/icons.svg#arrow-right" /></svg>
+            </button>
+            <button class="btn outline" data-do="book">
+              <svg aria-hidden="true"><use href="/pause/media/icons.svg#calendar-days" /></svg> Забронировать стол
+            </button>
+          </div>
+        </div>
+      </section>
+      <div class="wrap">
+        <div class="features">
+          <div>
+            <svg aria-hidden="true"><use href="/pause/media/icons.svg#leaf" /></svg>
+            <div>
+              <h2>Свежие продукты</h2>
+              <p>Ежедневные поставки<br />от проверенных фермеров</p>
+            </div>
+          </div>
+          <div>
+            <svg aria-hidden="true"><use href="/pause/media/icons.svg#chef-hat" /></svg>
+            <div>
+              <h2>Авторская кухня</h2>
+              <p>Уникальные блюда<br />от нашего шеф-повара</p>
+            </div>
+          </div>
+          <div>
+            <svg aria-hidden="true"><use href="/pause/media/icons.svg#concierge-bell" /></svg>
+            <div>
+              <h2>Уютная атмосфера</h2>
+              <p>Идеальное место<br />для встреч и отдыха</p>
+            </div>
+          </div>
+          <div>
+            <svg aria-hidden="true"><use href="/pause/media/icons.svg#star" /></svg>
+            <div>
+              <h2>Высокие оценки</h2>
+              <p>
+                <strong>4,9 <span>★</span></strong> на основе<br />1 200+ отзывов
+              </p>
+            </div>
+          </div>
+        </div>
+        <section class="row" id="menu">
+          <div class="intro">
+            <p class="tag">Наше меню</p>
+            <h2>Популярные <br />блюда</h2>
+            <p>Лучшее из нашего меню —<br />выбор гостей каждый день.</p>
+            <button class="btn small" data-do="menu">
+              Перейти в полное меню <svg aria-hidden="true"><use href="/pause/media/icons.svg#arrow-right" /></svg>
+            </button>
+          </div>
+          <div class="rail" id="popular"></div>
+          <button class="round next" aria-label="Следующие блюда" data-do="next">
+            <svg aria-hidden="true"><use href="/pause/media/icons.svg#arrow-right" /></svg>
+          </button>
+        </section>
+        <section id="about">
+          <button class="room" data-do="room" aria-label="Увеличить фотографию зала">
+            <img
+              src="/pause/media/room.webp" srcset="/pause/media/room-sm.webp 744w, /pause/media/room.webp 1254w" sizes="(max-width:850px) 90vw, 45vw"
+              alt="Интерьер кафе с зеленью, мягкими диванами и светильниками"
+              width="1254"
+              height="448"
+              loading="lazy"
+            />
+          </button>
+          <div>
+            <p class="tag">О нас</p>
+            <h2>Больше, чем просто кафе</h2>
+            <p>
+              Pause — это место, где вкус, атмосфера и люди создают особые моменты. Мы объединяем качественную
+              кухню, заботу о гостях и любовь к своему делу.
+            </p>
+            <div class="stats">
+              <div>
+                <svg aria-hidden="true"><use href="/pause/media/icons.svg#coffee" /></svg><strong>100+</strong>блюд в
+                меню
+              </div>
+              <div>
+                <svg aria-hidden="true"><use href="/pause/media/icons.svg#users" /></svg
+                ><strong>5 000+</strong>довольных гостей
+              </div>
+              <div>
+                <svg aria-hidden="true"><use href="/pause/media/icons.svg#trophy" /></svg
+                ><strong>4,9 <span>★</span></strong
+                >средняя оценка
+              </div>
+              <div>
+                <svg aria-hidden="true"><use href="/pause/media/icons.svg#calendar-days" /></svg
+                ><strong>3 года</strong>с вами
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="row" id="team">
+          <div class="intro">
+            <p class="tag">Наша команда</p>
+            <h2>Люди, которые <br />создают вкус</h2>
+            <p>Профессионалы, влюблённые<br />в своё дело.</p>
+            <button class="btn small" data-do="team">
+              Показать всю команду <svg aria-hidden="true"><use href="/pause/media/icons.svg#arrow-right" /></svg>
+            </button>
+          </div>
+          <div id="people"></div>
+        </section>
+        <section class="row" id="reviews">
+          <div class="intro">
+            <p class="tag">Отзывы гостей</p>
+            <h2>Что говорят <br />наши гости</h2>
+            <p>Спасибо, что выбираете Pause!</p>
+            <button class="btn small" data-do="review">
+              Оставить отзыв <svg aria-hidden="true"><use href="/pause/media/icons.svg#arrow-right" /></svg>
+            </button>
+          </div>
+          <div class="rail" id="quotes"></div>
+          <div class="pager">
+            <button class="round" data-do="prevQuote" aria-label="Предыдущий отзыв">
+              <svg aria-hidden="true"><use href="/pause/media/icons.svg#arrow-left" /></svg></button
+            ><button class="round" data-do="nextQuote" aria-label="Следующий отзыв">
+              <svg aria-hidden="true"><use href="/pause/media/icons.svg#arrow-right" /></svg>
+            </button>
+          </div>
+        </section>
+      </div>
+      <section id="contacts">
+        <h2>Заказывайте <br />удобно</h2>
+        <button data-do="delivery">
+          <svg aria-hidden="true"><use href="/pause/media/icons.svg#bike" /></svg
+          ><span><strong>Доставка</strong>Быстро и бережно</span></button
+        ><button data-do="pickup">
+          <svg aria-hidden="true"><use href="/pause/media/icons.svg#shopping-bag" /></svg
+          ><span><strong>Самовывоз</strong>Заберите заказ в кафе</span></button
+        ><button data-do="book">
+          <svg aria-hidden="true"><use href="/pause/media/icons.svg#calendar-days" /></svg
+          ><span><strong>Бронирование</strong>Столик онлайн</span>
+        </button>
+      </section>
+    </main>
+    <footer class="wrap">
+      <div class="bar">
+        <a class="logo" href="#home"><span>P</span>ause<small>café &amp; kitchen</small></a>
+        <nav>
+          <a href="#home">Главная</a><a href="#menu">Меню</a><a href="#about">О нас</a
+          ><a href="#team">Команда</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
+        </nav>
+        <div class="tools">
+          <button class="square" data-do="contacts" aria-label="Контакты кафе">
+            <svg aria-hidden="true"><use href="/pause/media/icons.svg#map-pin" /></svg></button
+          ><button class="square" data-do="copy" aria-label="Скопировать ссылку">
+            <svg aria-hidden="true"><use href="/pause/media/icons.svg#link" /></svg></button
+          ><button class="square" data-do="share" aria-label="Поделиться сайтом">
+            <svg aria-hidden="true"><use href="/pause/media/icons.svg#share-2" /></svg></button
+          ><a class="square" href="#home" aria-label="Наверх"
+            ><svg aria-hidden="true"><use href="/pause/media/icons.svg#arrow-right" /></svg
+          ></a>
+        </div>
+      </div>
+      <p class="notice">
+        Демонстрационный сайт. Кафе, контакты и отзывы вымышлены. Настоящие заказы и бронирования не
+        принимаются.
+      </p>
+    </footer>
+    <dialog aria-labelledby="modalName"><div id="panel"></div></dialog>
+    <div id="toast" role="status"></div>
+  <a class="dc-back" href="/#projects">← Вернуться в портфолио Daniil Codex</a>
+</body>
+</html>

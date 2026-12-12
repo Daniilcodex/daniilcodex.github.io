@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bN+b2nSyxq4ZEKSER9HXoWIL9A5MCbeAhU+ccTR+28E='; style-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; worker-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09171f">
+  <title>ОкнаПро — окна и остекление под ключ</title>
+    <script>'use strict';
+
+document.addEventListener('click', (event) => {
+  if (
+    !(event.target instanceof Element && event.target.closest('a.dc-back')) ||
+    event.defaultPrevented ||
+    event.button !== 0 ||
+    event.ctrlKey ||
+    event.metaKey ||
+    event.shiftKey ||
+    event.altKey
+  )
+    return;
+
+  // Skip in-page links within this demo, but never go back to an unrelated page.
+  const nav = window.navigation;
+  if (!nav?.currentEntry) return;
+  const entries = nav.entries();
+  for (let i = nav.currentEntry.index - 1; i >= 0; i--) {
+    const entry = entries[i];
+    if (!entry.url) return;
+    const url = new URL(entry.url);
+    if (url.origin !== location.origin) return;
+    if (url.pathname === location.pathname) continue;
+    if (url.pathname !== '/' && url.pathname !== '/index.html') return;
+
+    // Let the browser restore the original portfolio entry, including scroll position.
+    event.preventDefault();
+    nav.traverseTo(entry.key);
+    return;
+  }
+});
+</script>
+  <link rel="canonical" href="https://daniilcodex.github.io/oknapro/">
+  <meta property="og:url" content="https://daniilcodex.github.io/oknapro/">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ОкнаПро — окна и остекление под ключ">
+  <meta property="og:description" content="Демонстрационный сайт с калькулятором стоимости окон, сравнением профилей и галереей проектов.">
+  <meta property="og:image" content="https://daniilcodex.github.io/oknapro/assets/room.webp">
+  <meta property="og:image:alt" content="Свет заката в гостиной с панорамными окнами">
+  <meta name="description" content="Сравните оконные профили KBE, REHAU и VEKA, подберите размеры и рассчитайте стоимость остекления. Демонстрационный сайт ОкнаПро.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="/oknapro/init.js"></script>
+  <script defer src="icons.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#calculator">К калькулятору</a>
+  <header id="home" class="hero">
+    <picture class="scenery">
+      <source media="(max-width: 760px)" srcset="assets/room-small.webp">
+      <img src="assets/room.webp" fetchpriority="high" width="2000" height="667" alt="">
+    </picture>
+    <div class="top inner">
+      <a class="brand" href="#home"><img src="assets/mark.svg" width="36" height="36" alt=""><span>Окна<b>Про</b><small>Окна и остекление</small></span></a>
+      <nav id="nav" aria-label="Главное меню">
+        <a href="#home" aria-current="location">Главная</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#profiles">Профили</a>
+        <a href="#services">Услуги</a>
+        <a href="#offers">Акции</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts" data-open="contacts">Контакты</a>
+      </nav>
+      <div class="top-actions">
+        <button class="theme" aria-label="Тёмная тема" aria-pressed="false"><i data-icon="sun"></i><i data-icon="moon"></i></button>
+        <button class="primary phone" data-open="contacts" aria-label="+7 (800) 555-24-60 — телефон и контакты"><i data-icon="phone"></i><span>+7 (800) 555-24-60</span></button>
+        <button class="burger" aria-controls="nav" aria-expanded="false" aria-label="Меню"><i data-icon="menu"></i></button>
+      </div>
+    </div>
+    <div class="banner inner">
+      <div class="intro">
+        <div class="tag"><i data-icon="check"></i>Производство · Монтаж · Гарантия</div>
+        <h1>Современные окна<br>и остекление <em>под ключ</em></h1>
+        <p>Тёплые, надёжные и стильные решения<br>для дома, квартиры и бизнеса</p>
+        <div class="actions">
+          <svg class="curl" viewBox="0 0 50 54" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3C-4 30 18 42 43 47M33 37Q37 44 45 47L36 50"/></svg>
+          <a class="primary" href="#calculator"><i data-icon="calendar-days"></i>Рассчитать стоимость</a>
+          <button class="outline" data-open="measure"><i data-icon="user-round"></i>Вызвать замерщика</button>
+        </div>
+      </div>
+      <div class="highlights">
+        <button data-open="benefit:2"><i data-icon="shield-check"></i><span>Гарантия<br>до 10 лет</span></button>
+        <button data-open="benefit:1"><i data-icon="truck"></i><span>Монтаж<br>от 1 дня</span></button>
+        <a href="#offers"><i data-icon="percent"></i><span>Выгодные<br>акции</span></a>
+        <button data-open="benefit:3"><i data-icon="gem"></i><span>Качество<br>и надёжность</span></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="benefits">
+      <button data-open="measure"><i data-icon="tape"></i><span>Бесплатный замер<br>в удобное время</span></button>
+      <button data-open="benefit:1"><i data-icon="calendar-days"></i><span>Монтаж<br>от 1 дня</span></button>
+      <button data-open="benefit:2"><i data-icon="shield-check"></i><span>Гарантия<br>до 10 лет</span></button>
+      <button data-open="benefit:3"><i data-icon="layers"></i><span>Собственное<br>производство</span></button>
+      <a href="#reviews"><i data-icon="star"></i><span>Более 5 000<br>довольных клиентов</span></a>
+    </div>
+    <div class="tools row">
+      <section id="calculator" class="card">
+        <div class="title"><i data-icon="calculator"></i><div><h2>Калькулятор окон</h2><p>Узнайте стоимость за 1 минуту</p></div></div>
+        <div class="calculator-body">
+          <div class="preview">
+            <div class="model">
+              <div class="dimension vertical"><span id="heightLabel">1400 мм</span></div>
+              <div class="frame"><div class="glass"></div></div>
+              <div class="dimension horizontal"><span id="widthLabel">1300 мм</span></div>
+            </div>
+          </div>
+          <form id="estimate" autocomplete="off">
+            <fieldset>
+              <legend>Тип окна</legend>
+              <div class="types">
+                <label><input type="radio" name="type" value="1"><span>Одностворчатое</span></label>
+                <label><input type="radio" name="type" value="2" checked><span>Двухстворчатое</span></label>
+                <label><input type="radio" name="type" value="3"><span>Трёхстворчатое</span></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Размер, мм</legend>
+              <div class="sizes">
+                <label>Ширина<input id="width" aria-label="Ширина, мм" type="number" inputmode="numeric" min="500" max="3500" required value="1300"></label>
+                <span>×</span>
+                <label>Высота<input id="height" aria-label="Высота, мм" type="number" inputmode="numeric" min="500" max="2700" required value="1400"></label>
+              </div>
+              <small id="range-error" role="alert" hidden>Ширина от 500 до 3500 мм, высота от 500 до 2700 мм. Введите целые числа.</small>
+            </fieldset>
+            <label class="profiles-field">Профиль
+              <span class="select"><select id="profile" aria-label="Профиль">
+                <option value="0">KBE (базовый)</option>
+                <option value="1" selected>Rehau (популярный)</option>
+                <option value="2">VEKA (премиум)</option>
+              </select><i data-icon="chevron-down"></i></span>
+            </label>
+            <div class="total">
+              <button type="submit" class="primary"><i data-icon="calculator"></i>Рассчитать стоимость</button>
+              <div>Примерная цена<output aria-live="polite">от 12 900 ₽</output></div>
+            </div>
+          </form>
+        </div>
+      </section>
+      <section id="profiles" class="card">
+        <div class="title"><i data-icon="layers"></i><div><h2>Сравнение профилей</h2><p>Выберите оптимальный профиль для себя</p></div></div>
+        <div class="profiles"></div>
+      </section>
+    </div>
+    <div class="details row">
+      <section id="offers" class="card slider" aria-label="Акции">
+        <h2>Акции и специальные<br>предложения</h2>
+        <div class="offer-copy" aria-live="polite"></div>
+        <button class="light" data-open="offer">Подробнее <i data-icon="arrow-right"></i></button>
+      </section>
+      <section class="card steps">
+        <div class="title"><i data-icon="zap"></i><div><h2>Сроки монтажа</h2><p>Быстро, чисто и в срок</p></div></div>
+        <div class="timeline">
+          <button data-open="step:0"><span><b>1</b><i data-icon="tape"></i></span>Замер<small>бесплатно</small></button>
+          <i data-icon="arrow-right"></i>
+          <button data-open="step:1"><span><b>2</b><i data-icon="factory"></i></span>Изготовление<small>от 3 дней</small></button>
+          <i data-icon="arrow-right"></i>
+          <button data-open="step:2"><span><b>3</b><i data-icon="wrench"></i></span>Монтаж<small>от 1 дня</small></button>
+        </div>
+      </section>
+      <section id="reviews" class="card slider">
+        <div class="section-top">
+          <div class="title"><i data-icon="message-circle"></i><h2>Отзывы клиентов</h2></div>
+          <button class="link" data-open="reviews">Смотреть все <i data-icon="arrow-right"></i></button>
+        </div>
+        <div class="review" aria-live="polite"></div>
+      </section>
+    </div>
+    <div class="galleries row">
+      <section id="services" class="slider">
+        <div class="title"><i data-icon="panels-top-left"></i><div><h2>Наши услуги</h2><p>Комплексные решения, реальный результат</p></div></div>
+        <div class="tiles"></div>
+      </section>
+      <section id="projects" class="slider">
+        <div class="section-top">
+          <div class="title"><i data-icon="briefcase-business"></i><div><h2>Наши работы</h2><p>Примеры остекления домов и квартир</p></div></div>
+          <button class="link more" data-open="projects">Смотреть все проекты <i data-icon="arrow-right"></i></button>
+        </div>
+        <div class="tiles"></div>
+      </section>
+    </div>
+    <section class="measure">
+      <div class="title"><i data-icon="calendar-days"></i><div><h2>Вызовите замерщика бесплатно</h2><p>Точный расчёт, подбор профиля и консультация на месте</p></div></div>
+      <button class="primary" data-open="measure"><i data-icon="user-round"></i>Оставить заявку</button>
+    </section>
+    <section id="faq">
+      <div class="title"><i data-icon="circle-question-mark"></i><h2>Частые вопросы</h2></div>
+      <details><summary>Сколько длится изготовление окон?<i data-icon="plus"></i></summary><p>Стандартные окна изготавливаем от 3 рабочих дней после замера. Для цветного профиля и нестандартных форм срок рассчитывается отдельно.</p></details>
+      <details><summary>Можно ли оформить рассрочку?<i data-icon="plus"></i></summary><p>В демоверсии рассрочку оформить нельзя. В реальном проекте условия и график платежей согласовываются до подписания договора.</p></details>
+    </section>
+  </main>
+  <footer id="contacts">
+    <div class="inner">
+      <button class="demo-link" data-open="demo">Демоверсия</button>
+      <div class="socials">
+        <button aria-label="Telegram" data-open="social:0"><i data-icon="send"></i></button>
+        <button aria-label="ВКонтакте" data-open="social:1"><i data-icon="vk"></i></button>
+        <button aria-label="WhatsApp" data-open="social:2"><i data-icon="message-circle-more"></i></button>
+      </div>
+    </div>
+  </footer>
+  <dialog aria-labelledby="modal-heading">
+    <div class="modal">
+      <button class="dismiss" aria-label="Закрыть" data-close><i data-icon="x"></i></button>
+      <div id="content"></div>
+    </div>
+  </dialog>
+<a class="dc-back" href="/#projects">← Вернуться в портфолио Daniil Codex</a>
+</body>
+</html>

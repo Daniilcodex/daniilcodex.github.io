@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bN+b2nSyxq4ZEKSER9HXoWIL9A5MCbeAhU+ccTR+28E='; style-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; worker-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daniil Codex — веб-разработчик | Портфолио и разработка сайтов</title>
+    <meta
+      name="description"
+      content="Даниил, веб-разработчик. Создаю лендинги, многостраничные сайты и сервисы онлайн-записи. Посмотрите 6 проектов, узнайте условия работы и составьте бриф."
+    />
+    <link rel="canonical" href="https://daniilcodex.github.io/" />
+    <meta name="theme-color" content="#050505" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:url" content="https://daniilcodex.github.io/" />
+    <meta property="og:title" content="Daniil Codex — портфолио веб-разработчика" />
+    <meta
+      property="og:description"
+      content="Шесть сайтов для бизнеса и частных специалистов. От дизайна до запуска и поддержки."
+    />
+    <meta property="og:image" content="https://daniilcodex.github.io/media/cover.jpg" />
+    <meta property="og:image:alt" content="Daniil Codex — разработка сайтов" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/media/mark.svg" type="image/svg+xml" />
+    <link rel="preload" href="/oknapro/assets/cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/oknapro/assets/latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" href="/media/laptop-hd.webp" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Daniil Codex — портфолио веб-разработчика",
+        "url": "https://daniilcodex.github.io/",
+        "inLanguage": "ru",
+        "image": "https://daniilcodex.github.io/media/cover.jpg",
+        "author": {
+          "@type": "Person",
+          "name": "Даниил",
+          "alternateName": "Daniil Codex",
+          "jobTitle": "Веб-разработчик",
+          "url": "https://daniilcodex.github.io/"
+        },
+        "mainEntity": {
+          "@type": "ItemList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "WebPage",
+                "url": "https://daniilcodex.github.io/oknapro/",
+                "name": "ОкнаПро",
+                "description": "Сравнение оконных профилей и расчёт стоимости по размерам.",
+                "image": "https://daniilcodex.github.io/media/oknapro.webp"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "WebPage",
+                "url": "https://daniilcodex.github.io/logoped/",
+                "name": "Логопед-дефектолог",
+                "description": "Выбор формата занятий и запись на консультацию по календарю.",
+                "image": "https://daniilcodex.github.io/media/logoped.webp"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "WebPage",
+                "url": "https://daniilcodex.github.io/barber/",
+                "name": "Барбершоп THE BARBER",
+                "description": "Каталог стрижек, выбор мастера и свободного времени.",
+                "image": "https://daniilcodex.github.io/media/barber.webp"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "WebPage",
+                "url": "https://daniilcodex.github.io/kadr/",
+                "name": "Фотограф КАДР",
+                "description": "Фото и видео, сравнение пакетов съёмки и приём заявок.",
+                "image": "https://daniilcodex.github.io/media/kadr.webp"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "WebPage",
+                "url": "https://daniilcodex.github.io/pause/",
+                "name": "Кафе Pause",
+                "description": "Меню с поиском, корзина для заказа и бронирование столика.",
+                "image": "https://daniilcodex.github.io/media/pause.webp"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "WebPage",
+                "url": "https://daniilcodex.github.io/glamlife/",
+                "name": "Глэмпинг GlamLife",
+                "description": "Панорама со сменой времени суток, подбор домика и расчёт цены.",
+                "image": "https://daniilcodex.github.io/media/glamlife.webp"
+              }
+            }
+          ]
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body id="home">
+    <div class="page">
+      <div class="wrap">
+        <header>
+          <a class="brand" href="#home" aria-label="DC. Daniil Codex, в начало"
+            ><strong aria-hidden="true">DC<span>.</span></strong
+            ><b>Daniil Codex</b></a
+          >
+          <nav aria-label="Основное меню" id="nav">
+            <a href="#home">Главная</a>
+            <a href="#projects" aria-current="location">Проекты</a>
+            <button data-open="skills">Навыки</button>
+            <button data-open="about">Обо мне</button>
+            <a href="#contact">Контакты</a>
+          </nav>
+          <div class="controls">
+            <div class="theme" role="group" aria-label="Тема оформления">
+              <button aria-label="Светлая тема" data-color="light" aria-pressed="false">
+                <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#sun" /></svg></button
+              ><button aria-label="Тёмная тема" data-color="dark" aria-pressed="true">
+                <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#moon" /></svg>
+              </button>
+            </div>
+            <button class="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav">
+              <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#menu" /></svg
+              ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#x" /></svg>
+            </button>
+          </div>
+        </header>
+        <main>
+          <section class="hero" aria-labelledby="headline">
+            <div class="intro">
+              <div class="badge">
+                <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#code-xml" /></svg>
+                Веб-разработчик
+              </div>
+              <h1 id="headline">Мои <em>проекты</em></h1>
+              <p>
+                Разрабатываю сайты для бизнеса и&nbsp;частных специалистов. Продумываю дизайн, пишу код и
+                помогаю после запуска.
+              </p>
+              <div class="actions">
+                <a href="#projects" class="pill primary"
+                  ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#eye" /></svg> Посмотреть
+                  проекты</a
+                >
+                <a class="pill" href="/Daniil-Codex.pdf" download
+                  ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#download" /></svg>
+                  Скачать резюме</a
+                >
+              </div>
+            </div>
+            <div class="stage" aria-hidden="true">
+              <img src="/media/laptop-hd.webp" width="1727" height="911" fetchpriority="high" alt="" />
+              <svg class="orbits" viewBox="0 0 780 352" fill="none">
+                <g class="track one">
+                  <ellipse cx="409" cy="236" rx="340" ry="25" pathLength="100" />
+                  <ellipse cx="409" cy="236" rx="340" ry="25" pathLength="100" class="glint" />
+                </g>
+                <g class="track two">
+                  <ellipse cx="427" cy="206" rx="230" ry="82" pathLength="100" />
+                  <ellipse cx="427" cy="206" rx="230" ry="82" pathLength="100" class="glint" />
+                </g>
+              </svg>
+            </div>
+          </section>
+          <section class="directions" aria-labelledby="directions-title">
+            <h2 id="directions-title">Мои <em>направления</em></h2>
+            <div>
+              <button class="pill" data-open="landing">
+                <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#layers" /></svg>
+                Лендинги</button
+              ><button class="pill" data-open="site">
+                <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#layout-grid" /></svg>
+                Многостраничные сайты</button
+              ><button class="pill" data-open="auto">
+                <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#settings" /></svg>
+                Автоматизации
+              </button>
+            </div>
+          </section>
+          <section id="projects" aria-labelledby="works">
+            <h2 id="works">Мои <em>работы</em></h2>
+            <p>6 проектов в разных нишах</p>
+            <div class="grid">
+              <a href="/oknapro/" class="card">
+                <div class="preview">
+                  <img src="/media/oknapro.webp" width="560" height="360" alt="" loading="lazy" />
+                </div>
+                <div>
+                  <h3>ОкнаПро</h3>
+                  <p>Сравнение оконных профилей и расчёт стоимости по размерам.</p>
+                </div>
+                <span class="jump"
+                  ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
+                  ><span class="sr">Открыть сайт</span></span
+                ></a
+              >
+              <a href="/logoped/" class="card">
+                <div class="preview">
+                  <img src="/media/logoped.webp" width="560" height="360" alt="" loading="lazy" />
+                </div>
+                <div>
+                  <h3>Логопед-<wbr />дефектолог</h3>
+                  <p>Выбор формата занятий и запись на консультацию по календарю.</p>
+                </div>
+                <span class="jump"
+                  ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
+                  ><span class="sr">Открыть сайт</span></span
+                ></a
+              >
+              <a href="/barber/" class="card">
+                <div class="preview">
+                  <img src="/media/barber.webp" width="560" height="360" alt="" loading="lazy" />
+                </div>
+                <div>
+                  <h3>Барбершоп THE&nbsp;BARBER</h3>
+                  <p>Каталог стрижек, выбор мастера и свободного времени.</p>
+                </div>
+                <span class="jump"
+                  ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
+                  ><span class="sr">Открыть сайт</span></span
+                ></a
+              >
+              <a href="/kadr/" class="card">
+                <div class="preview">
+                  <img src="/media/kadr.webp" width="560" height="360" alt="" loading="lazy" />
+                </div>
+                <div>
+                  <h3>Фотограф КАДР</h3>
+                  <p>Фото и видео, сравнение пакетов съёмки и приём заявок.</p>
+                </div>
+                <span class="jump"
+                  ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
+                  ><span class="sr">Открыть сайт</span></span
+                ></a
+              >
+              <a href="/pause/" class="card">
+                <div class="preview">
+                  <img src="/media/pause.webp" width="560" height="360" alt="" loading="lazy" />
+                </div>
+                <div>
+                  <h3>Кафе Pause</h3>
+                  <p>Меню с поиском, корзина для заказа и бронирование столика.</p>
+                </div>
+                <span class="jump"
+                  ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
+                  ><span class="sr">Открыть сайт</span></span
+                ></a
+              >
+              <a href="/glamlife/" class="card">
+                <div class="preview">
+                  <img src="/media/glamlife.webp" width="560" height="360" alt="" loading="lazy" />
+                </div>
+                <div>
+                  <h3>Глэмпинг GlamLife</h3>
+                  <p>Панорама со сменой времени суток, подбор домика и расчёт цены.</p>
+                </div>
+                <span class="jump"
+                  ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
+                  ><span class="sr">Открыть сайт</span></span
+                ></a
+              >
+            </div>
+          </section>
+          <section id="contact">
+            <div>
+              <h2>Свяжитесь <em>со мной</em></h2>
+              <p>Подготовьте описание вашего проекта</p>
+            </div>
+            <button class="pill primary" data-open="brief">
+              <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#send" /></svg> Составить бриф
+              <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-right" /></svg>
+            </button>
+          </section>
+        </main>
+        <footer>
+          <a class="brand" href="#home" aria-label="DC. Daniil Codex, в начало"
+            ><strong aria-hidden="true">DC<span>.</span></strong
+            ><b>Daniil Codex</b></a
+          ><button data-open="terms">Условия работы</button
+          ><small>© 2026 Daniil Codex. Все права защищены.</small>
+        </footer>
+      </div>
+    </div>
+    <dialog id="skills" aria-labelledby="skills-title">
+      <div class="sheet">
+        <button class="close" aria-label="Закрыть">
+          <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#x" /></svg>
+        </button>
+        <h2 id="skills-title">Мои <em>навыки</em></h2>
+        <h3>Создаю сайты с нуля</h3>
+        <p>
+          Продумываю дизайн для телефона и компьютера, пишу код и добавляю плавную анимацию.
+        </p>
+        <h3>Делаю калькуляторы цен</h3>
+        <p>
+          В «ОкнаПро» посетитель вводит размеры окна, выбирает профиль и сразу видит примерную цену.
+        </p>
+        <h3>Настраиваю онлайн-запись</h3>
+        <p>
+          На демосайте «КАДР» можно выбрать пакет съёмки, дату и время. Календарь показывает,
+          какие часы доступны для выбранного пакета.
+        </p>
+        <h3>Помогаю с запуском сайта</h3>
+        <p>
+          Подключаю домен, готовлю сайт для поисковых систем и помогаю с обновлениями.
+        </p>
+      </div>
+    </dialog>
+    <dialog id="about" aria-labelledby="about-title">
+      <div class="sheet">
+        <button class="close" aria-label="Закрыть">
+          <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#x" /></svg>
+        </button>
+        <h2 id="about-title">Обо <em>мне</em></h2>
+        <p>
+          Меня зовут Даниил. Я разрабатываю сайты для специалистов и малого бизнеса. В каждом проекте
+          начинаю с действия, ради которого человек заходит на сайт. Для кафе это выбор блюда, для
+          фотографа — поиск свободной даты.
+        </p>
+        <p>
+          Беру на себя структуру, дизайн, программирование и публикацию. Показываю промежуточные версии,
+          чтобы вы могли проверить их на своём телефоне и компьютере.
+        </p>
+        <p>После запуска остаюсь на связи и помогаю с вопросами по работе сайта.</p>
+        <button class="pill" data-open="terms">
+          Условия работы
+          <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-right" /></svg>
+        </button>
+      </div>
+    </dialog>
+    <dialog id="landing" aria-labelledby="landing-title">
+      <div class="sheet">
+        <button class="close" aria-label="Закрыть">
+          <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#x" /></svg>
+        </button>
+        <h2 id="landing-title">Лендинги</h2>
+        <p>
+          Соберу на одной странице предложение, примеры работ, цены и ответы на вопросы. Посетитель
+          сможет сразу перейти к расчёту или записи.
+        </p>
+        <h3>Что входит</h3>
+        <p>Структура страницы, дизайн для телефона и компьютера, разработка, SEO и публикация.</p>
+        <a class="example" href="/oknapro/"
+          >Пример работы · ОкнаПро
+          <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
+        ></a>
+        <button class="pill primary" data-open="brief" data-kind="landing">
+          Составить бриф
+          <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-right" /></svg>
+        </button>
+      </div>
+    </dialog>
+    <dialog id="site" aria-labelledby="site-title">
+      <div class="sheet">
+        <button class="close" aria-label="Закрыть">
+          <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#x" /></svg>
+        </button>
+        <h2 id="site-title">Многостраничные сайты</h2>
+        <p>
+          Если у вас несколько услуг или большая коллекция работ, спроектирую разделы с понятными
+          адресами и общей навигацией.
+        </p>
+        <h3>Что входит</h3>
+        <p>
+          Карта сайта, шаблоны страниц, каталог с фильтрами, формы и подготовка страниц к индексации.
+          Заранее согласуем количество разделов и кто готовит контент.
+        </p>
+        <button class="pill primary" data-open="brief" data-kind="site">
+          Составить бриф
+          <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-right" /></svg>
+        </button>
+      </div>
+    </dialog>
+    <dialog id="auto" aria-labelledby="auto-title">
+      <div class="sheet">
+        <button class="close" aria-label="Закрыть">
+          <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#x" /></svg>
+        </button>
+        <h2 id="auto-title">Автоматизации</h2>
+        <p>
+          Помогу сократить ручную работу с заявками. Можно показать свободное время, рассчитать стоимость
+          заказа или собрать записи в одной панели.
+        </p>
+        <h3>Как это работает</h3>
+        <p>
+          В демоверсии «КАДР» календарь учитывает длительность съёмки. Для короткой встречи
+          достаточно одного свободного часа, а для съёмки на весь день нужна полностью свободная дата.
+        </p>
+        <a class="example" href="/kadr/"
+          >Пример работы · КАДР
+          <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
+        ></a>
+        <button class="pill primary" data-open="brief" data-kind="auto">
+          Составить бриф
+          <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-right" /></svg>
+        </button>
+      </div>
+    </dialog>
+    <dialog id="terms" aria-labelledby="terms-title">
+      <div class="sheet">
+        <button class="close" aria-label="Закрыть">
+          <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#x" /></svg>
+        </button>
+        <h2 id="terms-title">Условия <em>работы</em></h2>
+        <p>
+          Я Даниил, веб-разработчик Daniil Codex. Проектирую, разрабатываю и запускаю сайты, подключаю
+          интеграции и помогаю после запуска.
+        </p>
+        <h3>Задача и сроки</h3>
+        <p>
+          До старта письменно согласуем результат, этапы, сроки, стоимость, порядок приёмки и кто
+          предоставляет тексты и фото. Изменения объёма или сроков подтверждаем вместе.
+        </p>
+        <h3>Предоплата и отмена</h3>
+        <p>
+          Размер предоплаты согласуем индивидуально. Она входит в цену проекта. При отказе от заказа
+          предоставлю расчёт и верну остаток. Часть аванса, покрывающая фактические подтверждённые
+          расходы по договору, не возвращается в пределах, разрешённых законом.
+        </p>
+        <h3>Технические расходы</h3>
+        <p>
+          Все технические расходы на запуск и работу лендинга, многостраничного сайта или автоматизации
+          заказчик оплачивает отдельно от стоимости разработки. Сюда входят регистрация и продление
+          домена, хостинг, аренда серверов, покупка или аренда оборудования, лицензии, подписки и
+          другие необходимые сервисы.
+        </p>
+        <p>
+          До покупки или подключения письменно согласуем перечень расходов, суммы разовых и регулярных
+          платежей и сроки продления.
+        </p>
+        <h3>Пять раундов правок</h3>
+        <p>
+          В стоимость входят пять раундов в рамках согласованного задания. Один раунд — один общий список
+          замечаний к показанной версии. С шестого раунда и для новых функций отдельно согласуем цену до
+          начала работы. Свои ошибки и несоответствия заданию исправляю бесплатно, без списания раундов.
+        </p>
+        <h3>Передача и поддержка</h3>
+        <p>
+          Заранее определим, какие исходники, права и доступы я передам заказчику. После запуска остаюсь
+          на связи, отвечаю на вопросы и помогаю разобраться с сайтом. Объём дальнейших доработок
+          согласуем отдельно.
+        </p>
+        <small
+          >Это общие условия. Индивидуальную оферту с данными исполнителя и условиями конкретного проекта
+          направлю после обсуждения задачи. Обязательные права заказчика сохраняются.</small
+        >
+      </div>
+    </dialog>
+    <dialog id="brief" aria-labelledby="brief-title">
+      <div class="sheet">
+        <button class="close" aria-label="Закрыть">
+          <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#x" /></svg>
+        </button>
+        <h2 id="brief-title">Бриф <em>проекта</em></h2>
+        <form id="brief-form">
+          <p>
+            Соберите описание задачи для обсуждения со мной. Его можно будет дополнить и скопировать.
+            Заявка автоматически не отправляется.
+          </p>
+          <label
+            >Что вам нужно?<select name="kind">
+              <option value="landing">Лендинг</option>
+              <option value="site">Многостраничный сайт</option>
+              <option value="auto">Автоматизация</option>
+            </select></label
+          >
+          <fieldset>
+            <legend>Какие функции добавить?</legend>
+            <label><input type="checkbox" name="features" value="booking" />Онлайн-запись</label
+            ><label><input type="checkbox" name="features" value="quote" />Расчёт стоимости</label
+            ><label><input type="checkbox" name="features" value="catalog" />Каталог или меню</label
+            ><label><input type="checkbox" name="features" value="inbox" />Панель для заявок</label>
+          </fieldset>
+          <label
+            >Материалы для сайта<select name="materials">
+              <option value="start">Нужна помощь с текстами и фото</option>
+              <option value="part">Часть материалов есть</option>
+              <option value="ready">Всё готово</option>
+            </select></label
+          >
+          <button class="pill primary">
+            Составить бриф
+            <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-right" /></svg>
+          </button>
+        </form>
+        <div id="result" hidden>
+          <label
+            >Ваш текст для обсуждения<textarea
+              name="message"
+              rows="8"
+              maxlength="3000"
+              spellcheck="true"
+            ></textarea>
+          </label>
+          <p>
+            Текст можно изменить прямо здесь. Скопируйте его, чтобы отправить позже. Telegram пока не
+            подключён.
+          </p>
+          <div class="actions">
+            <button id="copy" class="pill primary">
+              <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#copy" /></svg>
+              Скопировать</button
+            ><button id="edit" class="pill">
+              <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#chevron-left" /></svg> Назад
+            </button>
+          </div>
+        </div>
+        <div role="status" id="status"></div>
+      </div>
+    </dialog>
+  </body>
+</html>

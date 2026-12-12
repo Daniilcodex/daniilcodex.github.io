@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bN+b2nSyxq4ZEKSER9HXoWIL9A5MCbeAhU+ccTR+28E='; style-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; worker-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>КАДР — фотограф и видеограф в Москве | Демосайт</title>
+    <script>'use strict';
+
+document.addEventListener('click', (event) => {
+  if (
+    !(event.target instanceof Element && event.target.closest('a.dc-back')) ||
+    event.defaultPrevented ||
+    event.button !== 0 ||
+    event.ctrlKey ||
+    event.metaKey ||
+    event.shiftKey ||
+    event.altKey
+  )
+    return;
+
+  // Skip in-page links within this demo, but never go back to an unrelated page.
+  const nav = window.navigation;
+  if (!nav?.currentEntry) return;
+  const entries = nav.entries();
+  for (let i = nav.currentEntry.index - 1; i >= 0; i--) {
+    const entry = entries[i];
+    if (!entry.url) return;
+    const url = new URL(entry.url);
+    if (url.origin !== location.origin) return;
+    if (url.pathname === location.pathname) continue;
+    if (url.pathname !== '/' && url.pathname !== '/index.html') return;
+
+    // Let the browser restore the original portfolio entry, including scroll position.
+    event.preventDefault();
+    nav.traverseTo(entry.key);
+    return;
+  }
+});
+</script>
+    <meta
+      name="description"
+      content="Свадебная, портретная и коммерческая съёмка в Москве. Посмотрите портфолио КАДР, сравните три пакета фото и видео и выберите свободное время онлайн."
+    />
+    <link rel="canonical" href="https://daniilcodex.github.io/kadr/" />
+    <meta name="theme-color" content="#020a1b" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="КАДР — фотограф и видеограф в Москве" />
+    <meta
+      property="og:description"
+      content="Свадьбы, портреты и события. Портфолио, цены и запись на съёмку онлайн."
+    />
+    <meta property="og:url" content="https://daniilcodex.github.io/kadr/" />
+    <meta property="og:image" content="https://daniilcodex.github.io/kadr/media/cover.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="media/mark.svg" />
+    <link
+      rel="preload"
+      href="media/roboto-condensed-cyrillic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "КАДР — фото и видеосъёмка",
+        "url": "https://daniilcodex.github.io/kadr/",
+        "areaServed": "Москва",
+        "image": "https://daniilcodex.github.io/kadr/media/cover.jpg",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Лайт",
+            "price": "12000",
+            "priceCurrency": "RUB",
+            "url": "https://daniilcodex.github.io/kadr/#plans"
+          },
+          {
+            "@type": "Offer",
+            "name": "История",
+            "price": "26000",
+            "priceCurrency": "RUB",
+            "url": "https://daniilcodex.github.io/kadr/#plans"
+          },
+          {
+            "@type": "Offer",
+            "name": "Полный день",
+            "price": "45000",
+            "priceCurrency": "RUB",
+            "url": "https://daniilcodex.github.io/kadr/#plans"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body id="top">
+    <div class="wrap">
+      <header>
+        <a href="#top" class="logo"
+          ><i
+            ><svg aria-hidden="true"><use href="media/icons.svg#scan" /></svg
+            ><svg aria-hidden="true"><use href="media/icons.svg#camera" /></svg></i
+          ><span>КАДР<small>Фото &amp; Видео</small></span></a
+        >
+        <nav>
+          <a href="#work">Портфолио</a><a href="#about">Услуги</a><a href="#plans">Пакеты</a
+          ><a href="#guide">Подготовка</a><a href="#reviews">Отзывы</a><a href="#contact">Контакты</a>
+        </nav>
+        <a href="#dates" class="btn hot"
+          ><svg aria-hidden="true"><use href="media/icons.svg#calendar-check" /></svg>Забронировать съёмку</a
+        ><button class="burger circle" aria-label="Меню" aria-expanded="false">
+          <svg aria-hidden="true"><use href="media/icons.svg#menu" /></svg>
+        </button>
+      </header>
+      <main>
+        <section class="hero">
+          <img
+            class="heroimg"
+            src="media/hero.webp"
+            srcset="media/portrait.webp 760w, media/hero.webp 1314w"
+            sizes="(max-width:680px) 118vw, 56vw"
+            alt="Женский портрет в синем и золотистом свете"
+            fetchpriority="high"
+            width="1314"
+            height="876"
+          />
+          <div class="copy">
+            <div class="eyebrow">
+              <svg aria-hidden="true"><use href="media/icons.svg#sparkles" /></svg>Фотограф и видеограф
+            </div>
+            <h1>Истории,<br />которые хочется<br />пересматривать</h1>
+            <p>Фотография и видеография в современном<br />авторском стиле</p>
+            <div class="actions">
+              <a href="#dates" class="btn hot"
+                ><svg aria-hidden="true"><use href="media/icons.svg#calendar-check" /></svg>Забронировать
+                дату</a
+              ><button class="btn" data-film="reel">
+                <svg aria-hidden="true"><use href="media/icons.svg#play" /></svg>Смотреть шоу-рил
+              </button>
+            </div>
+          </div>
+          <div class="stats">
+            <div><b>200+</b>проектов</div>
+            <div>
+              <b>5 <em>лет</em></b
+              >опыта
+            </div>
+            <div>
+              <b
+                >4,9 <svg aria-hidden="true"><use href="media/icons.svg#star" /></svg></b
+              >средняя оценка
+            </div>
+          </div>
+        </section>
+        <section id="work">
+          <div class="line">
+            <h2>Портфолио</h2>
+            <div class="filters">
+              <button data-cat="all" aria-pressed="true">
+                <svg aria-hidden="true"><use href="media/icons.svg#images" /></svg>Все работы</button
+              ><button data-cat="wedding" aria-pressed="false">
+                <svg aria-hidden="true"><use href="media/icons.svg#camera" /></svg>Свадьбы</button
+              ><button data-cat="portrait" aria-pressed="false">
+                <svg aria-hidden="true"><use href="media/icons.svg#user" /></svg>Портреты</button
+              ><button data-cat="events" aria-pressed="false">
+                <svg aria-hidden="true"><use href="media/icons.svg#party-popper" /></svg>События</button
+              ><button data-cat="brand" aria-pressed="false">
+                <svg aria-hidden="true"><use href="media/icons.svg#box" /></svg>Коммерция</button
+              ><button data-cat="video" aria-pressed="false">
+                <svg aria-hidden="true"><use href="media/icons.svg#play" /></svg>Видео
+              </button>
+            </div>
+            <button class="link" id="expand">
+              Всё портфолио <svg aria-hidden="true"><use href="media/icons.svg#arrow-up-right" /></svg>
+            </button>
+          </div>
+          <div class="gallery">
+            <button class="photo" data-tags="wedding video" data-film="vows">
+              <img src="media/wedding.webp" width="620" height="408" alt="Свадьба в горах" /><i
+                ><svg aria-hidden="true"><use href="media/icons.svg#play" /></svg></i
+              ><span>Свадьба в горах</span></button
+            ><button class="photo" data-tags="portrait">
+              <img src="media/studio.webp" width="620" height="408" alt="Студийный портрет" /><span
+                >Студийный портрет</span
+              ></button
+            ><button class="photo" data-tags="travel">
+              <img src="media/peak.webp" width="620" height="408" alt="Закат над вершинами" /><span
+                >Закат над вершинами</span
+              ></button
+            ><button class="photo" data-tags="events video" data-film="live">
+              <img src="media/show.webp" width="620" height="408" alt="Концерт в синем свете" /><i
+                ><svg aria-hidden="true"><use href="media/icons.svg#play" /></svg></i
+              ><span>Концерт в синем свете</span></button
+            ><button class="photo" data-tags="brand">
+              <img src="media/car.webp" width="620" height="408" alt="Автомобиль в студии" /><span
+                >Автомобиль в студии</span
+              ></button
+            ><button class="photo" data-tags="wedding" hidden>
+              <img
+                src="media/sunset.webp"
+                width="620"
+                height="408"
+                alt="Двое на закате"
+                loading="lazy"
+              /><span>Двое на закате</span></button
+            ><button class="photo" data-tags="portrait" hidden>
+              <img src="media/rain.webp" width="620" height="408" alt="Вечерний город" loading="lazy" /><span
+                >Вечерний город</span
+              ></button
+            ><button class="photo" data-tags="events" hidden>
+              <img
+                src="media/singer.webp"
+                width="620"
+                height="408"
+                alt="В свете софитов"
+                loading="lazy"
+              /><span>В свете софитов</span></button
+            ><button class="photo" data-tags="brand" hidden>
+              <img
+                src="media/perfume.webp"
+                width="620"
+                height="408"
+                alt="Аромат янтаря"
+                loading="lazy"
+              /><span>Аромат янтаря</span></button
+            ><button class="photo" data-tags="wedding events" hidden>
+              <img src="media/party.webp" width="620" height="408" alt="Свадебный ужин" loading="lazy" /><span
+                >Свадебный ужин</span
+              ></button
+            ><button class="photo" data-tags="portrait" hidden>
+              <img src="media/portrait.webp" width="620" height="408" alt="Цвет и свет" loading="lazy" /><span
+                >Цвет и свет</span
+              >
+            </button>
+          </div>
+        </section>
+        <section id="about">
+          <img src="media/artist.webp" alt="Фотограф с камерой" width="620" height="408" />
+          <div>
+            <h2>Обо мне</h2>
+            <p>
+              Привет! Я фотограф и видеограф из Москвы. Снимаю свадьбы, портреты, мероприятия и контент для
+              брендов. Помогу выбрать локацию и подскажу, как двигаться, чтобы в кадре вы оставались собой.
+            </p>
+          </div>
+          <div class="features">
+            <button data-feature="0">
+              <i
+                ><svg aria-hidden="true"><use href="media/icons.svg#camera" /></svg></i
+              >Индивидуальный<br />подход</button
+            ><button data-feature="1">
+              <i
+                ><svg aria-hidden="true"><use href="media/icons.svg#zap" /></svg></i
+              >Креативные<br />решения</button
+            ><button data-feature="2">
+              <i
+                ><svg aria-hidden="true"><use href="media/icons.svg#sliders-horizontal" /></svg></i
+              >Съёмка<br />и монтаж</button
+            ><button data-feature="3">
+              <i
+                ><svg aria-hidden="true"><use href="media/icons.svg#star" /></svg></i
+              >Высокое<br />качество
+            </button>
+          </div>
+        </section>
+        <section id="plans">
+          <div class="line">
+            <h2>Пакеты съёмок</h2>
+            <button class="link" id="compare">
+              Сравнить пакеты <svg aria-hidden="true"><use href="media/icons.svg#arrow-up-right" /></svg>
+            </button>
+          </div>
+          <div class="cards">
+            <article class="panel plan">
+              <div class="price">от <b>12 000 ₽</b></div>
+              <h3>
+                <svg aria-hidden="true"><use href="media/icons.svg#camera" /></svg>Лайт
+              </h3>
+              <p>Для личных съёмок,<br />контента и портретов</p>
+              <ul>
+                <li>
+                  <svg aria-hidden="true"><use href="media/icons.svg#check" /></svg>До 1 часа съёмки
+                </li>
+                <li>
+                  <svg aria-hidden="true"><use href="media/icons.svg#check" /></svg>20–40 фото с обработкой
+                </li>
+                <li>
+                  <svg aria-hidden="true"><use href="media/icons.svg#check" /></svg>Готовность до 3 дней
+                </li>
+              </ul>
+              <button class="btn blue" data-plan="0">
+                Подробнее <svg aria-hidden="true"><use href="media/icons.svg#arrow-right" /></svg>
+              </button>
+            </article>
+            <article class="panel plan">
+              <span class="badge hot">Популярный ✦</span>
+              <div class="price">от <b>26 000 ₽</b></div>
+              <h3>
+                <svg aria-hidden="true"><use href="media/icons.svg#video" /></svg>История
+              </h3>
+              <p>Для свадеб, мероприятий<br />и блогов</p>
+              <ul>
+                <li>
+                  <svg aria-hidden="true"><use href="media/icons.svg#check" /></svg>До 3 часов съёмки
+                </li>
+                <li>
+                  <svg aria-hidden="true"><use href="media/icons.svg#check" /></svg>60–100 фото
+                </li>
+                <li>
+                  <svg aria-hidden="true"><use href="media/icons.svg#check" /></svg>Ролик на 1–2 минуты
+                </li>
+                <li>
+                  <svg aria-hidden="true"><use href="media/icons.svg#check" /></svg>Готовность до 5 дней
+                </li>
+              </ul>
+              <button class="btn hot" data-plan="1">
+                Подробнее <svg aria-hidden="true"><use href="media/icons.svg#arrow-right" /></svg>
+              </button>
+            </article>
+            <article class="panel plan">
+              <div class="price">от <b>45 000 ₽</b></div>
+              <h3>
+                <svg aria-hidden="true"><use href="media/icons.svg#crown" /></svg>Полный день
+              </h3>
+              <p>Для съёмки события<br />от сборов до финала</p>
+              <ul>
+                <li>
+                  <svg aria-hidden="true"><use href="media/icons.svg#check" /></svg>До 10 часов съёмки
+                </li>
+                <li>
+                  <svg aria-hidden="true"><use href="media/icons.svg#check" /></svg>150+ фото
+                </li>
+                <li>
+                  <svg aria-hidden="true"><use href="media/icons.svg#check" /></svg>Фильм на 5–10 минут
+                </li>
+                <li>
+                  <svg aria-hidden="true"><use href="media/icons.svg#check" /></svg>Готовность до 7 дней
+                </li>
+              </ul>
+              <button class="btn blue" data-plan="2">
+                Подробнее <svg aria-hidden="true"><use href="media/icons.svg#arrow-right" /></svg>
+              </button>
+            </article>
+          </div>
+        </section>
+        <div class="split">
+          <section id="dates">
+            <h2>Свободные даты</h2>
+            <div class="scheduler">
+              <div class="panel" id="calendar" aria-live="polite">Загрузка расписания…</div>
+              <div class="legend">
+                <span>Свободно</span><span>Одно время</span><span>Занято</span
+                ><button class="btn blue" id="pick">
+                  <svg aria-hidden="true"><use href="media/icons.svg#calendar-days" /></svg>Выбрать дату
+                </button>
+              </div>
+            </div>
+          </section>
+          <section id="guide">
+            <h2>Как подготовиться к съёмке</h2>
+            <div class="steps">
+              <button class="panel" data-step="0">
+                <svg aria-hidden="true"><use href="media/icons.svg#shirt" /></svg
+                ><strong>Образ</strong>Подберём стиль и локацию</button
+              ><button class="panel" data-step="1">
+                <svg aria-hidden="true"><use href="media/icons.svg#notebook-text" /></svg
+                ><strong>Идеи</strong>Обсудим сюжет и пожелания</button
+              ><button class="panel" data-step="2">
+                <svg aria-hidden="true"><use href="media/icons.svg#pencil-ruler" /></svg
+                ><strong>Подготовка</strong>Соберём вещи и аксессуары</button
+              ><button class="panel" data-step="3">
+                <svg aria-hidden="true"><use href="media/icons.svg#camera" /></svg
+                ><strong>В день съёмки</strong>Как настроиться перед стартом
+              </button>
+            </div>
+            <button class="link" id="tips">
+              Подробный гид по подготовке
+              <svg aria-hidden="true"><use href="media/icons.svg#arrow-up-right" /></svg>
+            </button>
+          </section>
+        </div>
+        <section id="reviews">
+          <h2>Отзывы клиентов</h2>
+          <div class="carousel">
+            <button class="circle" aria-label="Предыдущий отзыв">
+              <svg aria-hidden="true"><use href="media/icons.svg#chevron-left" /></svg>
+            </button>
+            <div class="cards">
+              <article class="panel review">
+                <img src="media/anna.webp" alt="" width="62" height="62" />
+                <div>
+                  <h3>Анастасия К.</h3>
+                  <span aria-label="5 из 5">★★★★★</span>
+                  <p>
+                    «Даже не заметила, как прошёл час. Обычно теряюсь перед камерой, а тут нравлюсь себе на
+                    каждом фото!»
+                  </p>
+                </div>
+              </article>
+              <article class="panel review">
+                <img src="media/dima.webp" alt="" width="62" height="62" />
+                <div>
+                  <h3>Дмитрий С.</h3>
+                  <span aria-label="5 из 5">★★★★★</span>
+                  <p>
+                    «В ролике остались и звук зала, и лица ребят за сценой. Смотрю и снова чувствую тот
+                    вечер.»
+                  </p>
+                </div>
+              </article>
+              <article class="panel review">
+                <img src="media/elena.webp" alt="" width="62" height="62" />
+                <div>
+                  <h3>Елена М.</h3>
+                  <span aria-label="5 из 5">★★★★★</span>
+                  <p>
+                    «Спасибо за внимание к деталям. В альбоме даже есть момент, когда папа впервые увидел меня
+                    в платье.»
+                  </p>
+                </div>
+              </article>
+              <article class="panel review">
+                <i>М</i>
+                <div>
+                  <h3>Мария В.</h3>
+                  <span aria-label="5 из 5">★★★★★</span>
+                  <p>«Думали, дождь испортит прогулку. А кадры под зонтом стали любимыми.»</p>
+                </div>
+              </article>
+              <article class="panel review">
+                <i>А</i>
+                <div>
+                  <h3>Алексей Л.</h3>
+                  <span aria-label="5 из 5">★★★★★</span>
+                  <p>
+                    «Сняли всю коллекцию за три часа. Получили и кадры для сайта, и короткое видео для
+                    запуска.»
+                  </p>
+                </div>
+              </article>
+            </div>
+            <button class="circle" aria-label="Следующий отзыв">
+              <svg aria-hidden="true"><use href="media/icons.svg#chevron-right" /></svg>
+            </button>
+          </div>
+        </section>
+        <section id="contact" class="panel">
+          <h2>Заявка <br />на съёмку</h2>
+          <form id="request" method="post" autocomplete="off">
+            <div class="fields">
+              <div>
+                <svg aria-hidden="true"><use href="media/icons.svg#user" /></svg
+                ><input
+                  required
+                  name="name"
+                  autocomplete="off"
+                  placeholder="Ваше имя"
+                  aria-label="Ваше имя"
+                  minlength="2"
+                  maxlength="70"
+                />
+              </div>
+              <div>
+                <svg aria-hidden="true"><use href="media/icons.svg#phone" /></svg
+                ><input
+                  required
+                  name="phone"
+                  type="tel"
+                  autocomplete="off"
+                  placeholder="Телефон +7"
+                  aria-label="Телефон"
+                  maxlength="24"
+                />
+              </div>
+              <div>
+                <svg aria-hidden="true"><use href="media/icons.svg#camera" /></svg
+                ><select name="type" required aria-label="Тип съёмки">
+                  <option value="">Тип съёмки</option>
+                  <option>Свадьба</option>
+                  <option>Портрет</option>
+                  <option>Мероприятие</option>
+                  <option>Коммерческая съёмка</option>
+                  <option>Видео</option>
+                  <option>Другое</option>
+                </select>
+              </div>
+              <div>
+                <svg aria-hidden="true"><use href="media/icons.svg#box" /></svg
+                ><select aria-label="Пакет" name="plan">
+                  <option>Лайт</option>
+                  <option>История</option>
+                  <option>Полный день</option>
+                </select>
+              </div>
+              <div>
+                <svg aria-hidden="true"><use href="media/icons.svg#calendar-days" /></svg
+                ><button type="button" id="dateBtn">Желаемая дата</button>
+              </div>
+              <div>
+                <svg aria-hidden="true"><use href="media/icons.svg#calendar-check" /></svg
+                ><select name="time" aria-label="Время по Москве">
+                  <option value="">Время (МСК)</option>
+                </select>
+              </div>
+              <div>
+                <svg aria-hidden="true"><use href="media/icons.svg#message-square" /></svg
+                ><input
+                  name="comment"
+                  maxlength="600"
+                  aria-label="Комментарий"
+                  placeholder="Комментарий (по желанию)"
+                />
+              </div>
+            </div>
+            <div class="submit">
+              <button class="btn hot" type="submit">
+                <svg aria-hidden="true"><use href="media/icons.svg#send" /></svg>Проверить запись</button>
+              <p class="demo-hint">Демосайт. Укажите вымышленные данные или <button type="button" class="link" id="example">заполните пример</button>.</p>
+              <button class="link" type="button" id="privacy">Как это работает</button>
+              <div role="status"></div>
+            </div>
+          </form>
+        </section>
+      </main>
+      <footer>
+        <a href="#top" class="logo"
+          ><i
+            ><svg aria-hidden="true"><use href="media/icons.svg#scan" /></svg
+            ><svg aria-hidden="true"><use href="media/icons.svg#camera" /></svg></i
+          ><span>КАДР<small>Фото &amp; Видео</small></span></a
+        >
+        <nav>
+          <a href="#work">Портфолио</a><a href="#about">Услуги</a><a href="#plans">Пакеты</a
+          ><a href="#guide">Подготовка</a><a href="#reviews">Отзывы</a><a href="#contact">Контакты</a>
+        </nav>
+        <div class="social">
+          <button class="circle" aria-label="Поделиться" id="share">
+            <svg aria-hidden="true"><use href="media/icons.svg#share-2" /></svg></button
+          ><button aria-label="Шоу-рил" class="circle" data-film="reel">
+            <svg aria-hidden="true"><use href="media/icons.svg#film" /></svg></button
+          ><a aria-label="Записаться" class="circle" href="#contact"
+            ><svg aria-hidden="true"><use href="media/icons.svg#send" /></svg
+          ></a>
+        </div>
+      </footer>
+    </div>
+    <dialog aria-labelledby="modalTitle">
+      <div class="modalHead">
+        <h2 id="modalTitle"></h2>
+        <button class="circle" aria-label="Закрыть">
+          <svg aria-hidden="true"><use href="media/icons.svg#x" /></svg>
+        </button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+  <a class="dc-back" href="/#projects">← Вернуться в портфолио Daniil Codex</a>
+</body>
+</html>

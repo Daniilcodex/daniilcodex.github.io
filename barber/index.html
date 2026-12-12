@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bN+b2nSyxq4ZEKSER9HXoWIL9A5MCbeAhU+ccTR+28E='; style-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; worker-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>THE BARBER — мужские стрижки и уход за бородой | Демо</title>
+    <script>'use strict';
+
+document.addEventListener('click', (event) => {
+  if (
+    !(event.target instanceof Element && event.target.closest('a.dc-back')) ||
+    event.defaultPrevented ||
+    event.button !== 0 ||
+    event.ctrlKey ||
+    event.metaKey ||
+    event.shiftKey ||
+    event.altKey
+  )
+    return;
+
+  // Skip in-page links within this demo, but never go back to an unrelated page.
+  const nav = window.navigation;
+  if (!nav?.currentEntry) return;
+  const entries = nav.entries();
+  for (let i = nav.currentEntry.index - 1; i >= 0; i--) {
+    const entry = entries[i];
+    if (!entry.url) return;
+    const url = new URL(entry.url);
+    if (url.origin !== location.origin) return;
+    if (url.pathname === location.pathname) continue;
+    if (url.pathname !== '/' && url.pathname !== '/index.html') return;
+
+    // Let the browser restore the original portfolio entry, including scroll position.
+    event.preventDefault();
+    nav.traverseTo(entry.key);
+    return;
+  }
+});
+</script>
+    <meta
+      name="description"
+      content="Демосайт барбершопа THE BARBER. Сравните мужские стрижки, цены и работы мастеров. Попробуйте онлайн-запись с календарём без отправки заявки."
+    />
+    <link rel="canonical" href="https://daniilcodex.github.io/barber/" />
+    <meta name="theme-color" content="#080706" />
+    <meta property="og:url" content="https://daniilcodex.github.io/barber/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="THE BARBER — демосайт мужского барбершопа" />
+    <meta
+      property="og:description"
+      content="Стрижки, борода, бритьё и уход. Выберите образ и попробуйте демозапись к мастеру."
+    />
+    <meta property="og:image" content="https://daniilcodex.github.io/barber/media/hero.webp" />
+    <meta property="og:image:alt" content="Мужчина с фейдом и бородой в кресле барбершопа" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "url": "https://daniilcodex.github.io/barber/",
+        "name": "THE BARBER — демосайт барбершопа",
+        "inLanguage": "ru",
+        "description": "Демонстрация каталога мужских стрижек и онлайн-записи.",
+        "image": "https://daniilcodex.github.io/barber/media/hero.webp"
+      }
+    </script>
+    <script src="/barber/init.js"></script>
+    <link rel="icon" href="media/mark.svg" />
+    <link rel="preload" href="media/roboto-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script src="catalog.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body id="home">
+    <div class="hero">
+      <picture
+        ><source media="(max-width:680px)" srcset="media/hero-small.webp" />
+        <source media="(max-width:1200px)" srcset="media/hero-mid.webp" />
+        <img
+          src="media/hero.webp"
+          width="1900"
+          height="828"
+          alt="Мужская стрижка с фейдом и оформлением бороды"
+          fetchpriority="high"
+      /></picture>
+      <header class="wrap">
+        <a href="#home" class="logo" title="В начало"
+          ><svg class="icon" aria-hidden="true"><use href="media/icons.svg#scissors" /></svg
+          ><span><small>THE</small>BARBER</span></a
+        >
+        <nav>
+          <a href="#services">Услуги</a><a href="#masters">Мастера</a><a href="#portfolio">Портфолио</a
+          ><a href="#interior">Интерьер</a><a href="#offers">Акции</a><a href="#reviews">Отзывы</a
+          ><a href="#contacts">Контакты</a>
+        </nav>
+        <button class="gold" data-act="book">
+          <svg class="icon" aria-hidden="true"><use href="media/icons.svg#calendar-days" /></svg
+          >Записаться</button
+        ><button data-act="menu" aria-label="Меню" class="hamb">
+          <svg class="icon" aria-hidden="true"><use href="media/icons.svg#menu" /></svg>
+        </button>
+      </header>
+      <div class="wrap">
+        <div class="intro">
+          <p class="eyebrow">Мужской барбершоп</p>
+          <h1>THE<br />BARBER</h1>
+          <p class="tagline">Стиль. Уход. Атмосфера.</p>
+          <p class="copy">
+            Современный барбершоп для мужчин, где заботятся о твоём стиле, уверенности и&nbsp;комфорте.
+          </p>
+        </div>
+        <div class="actions">
+          <button class="gold" data-act="book">
+            <svg class="icon" aria-hidden="true"><use href="media/icons.svg#calendar-days" /></svg
+            >Онлайн-запись
+            <svg class="icon" aria-hidden="true"><use href="media/icons.svg#arrow-right" /></svg></button
+          ><button class="dark" data-act="about">
+            <svg class="icon" aria-hidden="true"><use href="media/icons.svg#circle-play" /></svg>О нас
+          </button>
+        </div>
+        <div class="benefits">
+          <a href="#masters"
+            ><svg class="icon" aria-hidden="true"><use href="media/icons.svg#crown" /></svg
+            >Опытные<br />мастера</a
+          ><a href="#services"
+            ><svg class="icon" aria-hidden="true"><use href="media/icons.svg#gem" /></svg
+            >Премиальный<br />сервис</a
+          ><a href="#interior"
+            ><svg class="icon" aria-hidden="true"><use href="media/icons.svg#armchair" /></svg
+            >Уютная<br />атмосфера</a
+          >
+        </div>
+      </div>
+    </div>
+    <main class="wrap">
+      <section id="services" aria-label="Категории услуг">
+        <button data-act="category" data-id="0">
+          <svg class="icon" aria-hidden="true"><use href="media/icons.svg#scissors" /></svg>Стрижки</button
+        ><button data-act="category" data-id="1">
+          <svg class="icon" aria-hidden="true"><use href="media/icons.svg#beard" /></svg>Борода</button
+        ><button data-act="category" data-id="2">
+          <svg class="icon" aria-hidden="true"><use href="media/icons.svg#razor" /></svg>Бритьё</button
+        ><button data-act="category" data-id="3">
+          <svg class="icon" aria-hidden="true"><use href="media/icons.svg#face" /></svg>Уход за лицом</button
+        ><button data-act="category" data-id="4">
+          <svg class="icon" aria-hidden="true"><use href="media/icons.svg#jar" /></svg>Стайлинг</button
+        ><button data-act="category" data-id="5">
+          <svg class="icon" aria-hidden="true"><use href="media/icons.svg#bottle" /></svg>Уход за кожей</button
+        ><button data-act="category" data-id="6">
+          <svg class="icon" aria-hidden="true"><use href="media/icons.svg#gift" /></svg>Комплексы
+        </button>
+      </section>
+      <section class="row" id="masters">
+        <div>
+          <h2>Наши мастера</h2>
+          <p>Команда профессионалов, которые создают стиль и ухаживают за деталями.</p>
+          <button class="gold mini" data-act="team">
+            Познакомиться с командой<svg class="icon" aria-hidden="true">
+              <use href="media/icons.svg#arrow-right" />
+            </svg>
+          </button>
+        </div>
+        <div class="rail">
+          <div class="track"></div>
+          <button class="round next" data-act="next" aria-label="Листать дальше">
+            <svg class="icon" aria-hidden="true"><use href="media/icons.svg#chevron-right" /></svg>
+          </button>
+        </div>
+      </section>
+      <section class="row" id="portfolio">
+        <div>
+          <h2>Портфолио</h2>
+          <p>Выберите свой образ. Стрижки, оформление бороды и варианты укладки.</p>
+          <button class="gold mini" data-act="gallery">
+            Смотреть все работы<svg class="icon" aria-hidden="true">
+              <use href="media/icons.svg#arrow-right" />
+            </svg>
+          </button>
+        </div>
+        <div class="rail">
+          <div class="track"></div>
+          <button class="round next" data-act="next" aria-label="Листать дальше">
+            <svg class="icon" aria-hidden="true"><use href="media/icons.svg#chevron-right" /></svg>
+          </button>
+        </div>
+      </section>
+      <section class="row" id="interior">
+        <div>
+          <h2>
+            Атмосфера<br />
+            и интерьер
+          </h2>
+          <p>Тёплый свет, кожаные кресла и любимая музыка. Загляните в наш зал.</p>
+        </div>
+        <div class="rail"><div class="track"></div></div>
+      </section>
+      <div class="prices">
+        <section id="price">
+          <h2>Услуги и прайс</h2>
+          <button data-act="detail" data-id="0">
+            <svg class="icon" aria-hidden="true"><use href="media/icons.svg#scissors" /></svg>Мужская
+            стрижка<span>2 500 ₽</span></button
+          ><button data-act="detail" data-id="7">
+            <svg class="icon" aria-hidden="true"><use href="media/icons.svg#beard" /></svg>Оформление
+            бороды<span>1 300 ₽</span></button
+          ><button data-act="detail" data-id="9">
+            <svg class="icon" aria-hidden="true"><use href="media/icons.svg#razor" /></svg>Королевское
+            бритьё<span>2 000 ₽</span></button
+          ><button data-act="detail" data-id="17">
+            <svg class="icon" aria-hidden="true"><use href="media/icons.svg#layers" /></svg>Комплекс «Стрижка
+            + борода»<span>3 500 ₽</span></button
+          ><button data-act="detail" data-id="11">
+            <svg class="icon" aria-hidden="true"><use href="media/icons.svg#face" /></svg>Уход за лицом<span
+              >1 800 ₽</span
+            ></button
+          ><button data-act="detail" data-id="13">
+            <svg class="icon" aria-hidden="true"><use href="media/icons.svg#jar" /></svg>Стайлинг и уход<span
+              >800 ₽</span
+            >
+          </button>
+          <button class="gold mini" data-act="category">
+            Весь прайс <svg class="icon" aria-hidden="true"><use href="media/icons.svg#arrow-right" /></svg>
+          </button>
+        </section>
+        <div>
+          <section id="offers">
+            <button data-act="promo">
+              <svg class="icon" aria-hidden="true"><use href="media/icons.svg#crown" /></svg>
+              <h2>Акции<br />и специальные<br />предложения</h2>
+              <span><b>−25%</b>для новых<br />клиентов</span></button
+            ><button data-act="bundle">
+              <svg class="icon" aria-hidden="true"><use href="media/icons.svg#gift" /></svg
+              ><span><strong>Комплекс</strong>«Стрижка + Борода»<br />по специальной цене</span>
+            </button>
+          </section>
+          <section id="reviews">
+            <div class="split">
+              <h2>Отзывы клиентов</h2>
+              <button data-act="reviews">
+                Все отзывы
+                <svg class="icon" aria-hidden="true"><use href="media/icons.svg#arrow-right" /></svg>
+              </button>
+            </div>
+            <div id="quotes"></div>
+          </section>
+        </div>
+      </div>
+      <section class="row" id="booking">
+        <div>
+          <h2>Онлайн-запись</h2>
+          <p>Выберите услугу, мастера, дату и время. Запись демонстрационная.</p>
+        </div>
+        <div id="summary"></div>
+      </section>
+    </main>
+    <footer class="wrap" id="contacts">
+      <a href="#home" class="logo" title="В начало"
+        ><svg class="icon" aria-hidden="true"><use href="media/icons.svg#scissors" /></svg
+        ><span><small>THE</small>BARBER</span></a
+      >
+      <div>
+        <h2>Контакты</h2>
+        <button data-act="map">
+          <svg class="icon" aria-hidden="true"><use href="media/icons.svg#map-pin" /></svg>г. Москва, ул.
+          Тверская, 12</button
+        ><button data-act="contact">
+          <svg class="icon" aria-hidden="true"><use href="media/icons.svg#phone" /></svg>+7 (495) 000-00-00</button
+        ><button data-act="book">
+          <svg class="icon" aria-hidden="true"><use href="media/icons.svg#clock" /></svg>Ежедневно с 10:00 до
+          22:00
+        </button>
+        <div class="socials">
+          <button data-act="social" data-id="0" aria-label="Канал">
+            <svg class="icon" aria-hidden="true"><use href="media/icons.svg#send" /></svg></button
+          ><button data-act="social" data-id="1" aria-label="Чат">
+            <svg class="icon" aria-hidden="true"><use href="media/icons.svg#message-circle" /></svg></button
+          ><button data-act="social" data-id="2" aria-label="Фотолента">
+            <svg class="icon" aria-hidden="true"><use href="media/icons.svg#camera" /></svg>
+          </button>
+        </div>
+      </div>
+      <button class="map" data-act="map">
+        <svg class="icon" aria-hidden="true"><use href="media/icons.svg#map-pin" /></svg
+        ><span><b>THE BARBER</b>ул. Тверская, 12</span>
+      </button>
+      <div>
+        <h2>Будь в курсе акций</h2>
+        <p>Попробуйте демоподписку на новости и специальные предложения.</p>
+        <form>
+          <input
+            id="demo-email"
+            type="email"
+            placeholder="Введите e-mail"
+            aria-label="Электронная почта"
+            required
+            maxlength="254"
+            autocomplete="off"
+          /><button class="gold" aria-label="Попробовать подписку">
+            <svg class="icon" aria-hidden="true"><use href="media/icons.svg#arrow-right" /></svg>
+          </button>
+        </form>
+      </div>
+      <small
+        >THE BARBER · Демо-версия сайта. Барбершоп, мастера, адрес и отзывы вымышлены. Запись и рассылка не
+        выполняются.</small
+      >
+    </footer>
+    <dialog aria-labelledby="modalTitle">
+      <button class="round close" aria-label="Закрыть" data-act="close">
+        <svg class="icon" aria-hidden="true"><use href="media/icons.svg#x" /></svg>
+      </button>
+      <div id="panel"></div>
+    </dialog>
+  <a class="dc-back" href="/#projects">← Вернуться в портфолио Daniil Codex</a>
+</body>
+</html>
