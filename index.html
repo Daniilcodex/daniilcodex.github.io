@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru" data-theme="dark">
+<html lang="ru">
   <head>
     <meta charset="utf-8" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bN+b2nSyxq4ZEKSER9HXoWIL9A5MCbeAhU+ccTR+28E='; style-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self'; worker-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'" />
@@ -45,122 +45,52 @@
           >
           <nav aria-label="Основное меню" id="nav">
             <a href="#home" aria-current="location">Главная</a>
+            <a href="#approach">Подход</a>
             <a href="#projects">Проекты</a>
             <button data-open="skills">Навыки</button>
             <button data-open="about">Обо мне</button>
             <a href="#contact">Контакты</a>
           </nav>
-          <div class="controls">
-            <div class="theme" role="group" aria-label="Тема оформления">
-              <button aria-label="Светлая тема" data-color="light" aria-pressed="false">
-                <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#sun" /></svg></button
-              ><button aria-label="Тёмная тема" data-color="dark" aria-pressed="true">
-                <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#moon" /></svg>
-              </button>
-            </div>
-            <button class="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav">
-              <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#menu" /></svg
-              ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#x" /></svg>
-            </button>
-          </div>
+          <button class="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav">
+            <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#menu" /></svg>
+            <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#x" /></svg>
+          </button>
         </header>
         <main>
-          <section class="hero" aria-labelledby="headline">
-            <div class="intro">
-              <div class="badge">
-                <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#code-xml" /></svg>
-                Веб-разработчик
-              </div>
-              <h1 id="headline">Портфолио</h1>
-              <p>
-                Я Даниил. Создаю сайты для бизнеса и&nbsp;частных специалистов. Продумываю дизайн,
-                пишу код и помогаю после запуска.
-              </p>
-              <div class="actions">
-                <a href="#projects" class="pill primary"
-                  ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#eye" /></svg> Посмотреть
-                  проекты</a
-                >
-                <a class="pill" href="/Daniil-Codex.pdf" download
-                  ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#download" /></svg>
-                  Скачать резюме</a
-                >
-              </div>
-            </div>
-            <div class="stage" aria-hidden="true">
-              <picture>
-                <source media="(max-width: 450px) and (max-resolution: 2dppx)" srcset="/media/laptop-760.webp" />
-                <source media="(max-width: 740px) and (max-resolution: 2dppx), (max-width: 460px) and (max-resolution: 3dppx)" srcset="/media/laptop-1152.webp" />
-                <img src="/media/laptop-hd.webp" width="1727" height="911" fetchpriority="high" alt="" />
-              </picture>
-              <svg class="orbits" viewBox="0 0 780 352" fill="none">
-                <g class="track one">
-                  <ellipse cx="409" cy="236" rx="340" ry="25" pathLength="100" />
-                  <ellipse cx="409" cy="236" rx="340" ry="25" pathLength="100" class="glint" />
-                </g>
-                <g class="track two">
-                  <ellipse cx="427" cy="206" rx="230" ry="82" pathLength="100" />
-                  <ellipse cx="427" cy="206" rx="230" ry="82" pathLength="100" class="glint" />
-                </g>
-              </svg>
-            </div>
-          </section>
-          <section class="directions" aria-labelledby="directions-title">
-            <h2 id="directions-title">Мои <em>направления</em></h2>
-            <div>
-              <button class="pill" data-open="landing">
-                <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#layers" /></svg>
-                Лендинги</button
-              ><button class="pill" data-open="auto">
-                <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#settings" /></svg>
-                Автоматизации
-              </button>
-            </div>
-          </section>
-          <div class="story">
-            <section id="offer" class="split" aria-labelledby="offer-title">
+          <div class="story" id="approach" tabindex="-1" aria-labelledby="offer-title" role="region">
+            <section id="offer">
               <div class="lead">
                 <h2 id="offer-title">Один человек,<br /> <em>один проект</em></h2>
-                <p>От первого разговора до запуска сайтом занимаюсь я. Вы всегда знаете, кому написать, если нужно что-то уточнить или изменить.</p>
+                <p>Вы обсуждаете сайт напрямую со мной. Я пишу тексты, создаю дизайн и запускаю сайт. Вам не придётся искать других специалистов и объяснять каждому задачу заново.</p>
               </div>
-              <div class="pitch">
-                <p>Я делаю <strong>лендинги под ключ.</strong> Помогаю рассказать о вашем деле простыми словами и показать, что получит клиент.</p>
-                <div class="price">
-                  <span>Стоимость разработки</span>
-                  <strong>По договорённости</strong>
-                </div>
-                <p>
-                  Сначала обсудим, что нужно разместить на странице и какие функции добавить.
-                  Затем я предложу план работы. <strong>Цену и сроки согласуем до начала разработки.</strong>
-                </p>
-              </div>
+              <img src="/media/approach.svg" width="540" height="320" alt="" decoding="async" />
             </section>
 
             <section class="benefits" aria-labelledby="benefits-title">
               <div class="lead">
-                <h2 id="benefits-title">Что помогает клиенту <em>выбрать вас</em></h2>
-                <p>Сначала человек замечает оформление. Дальше он ищет подробности об услуге, смотрит условия и решает, готов ли связаться с вами.</p>
+                <h2 id="benefits-title">Почему клиенты <em>выбирают вас</em></h2>
+                <p>Показываю, чем вы отличаетесь от конкурентов. Подбираю примеры, по которым посетитель сразу поймёт, что вы можете для него сделать.</p>
               </div>
               <div class="benefit-list">
                 <div>
                   <span class="tile"><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#focus" /></svg></span>
-                  <h3>Узнаваемый стиль</h3>
-                  <p>Подбираю цвета, шрифты и фотографии так, чтобы сайт передавал характер вашего бизнеса и запоминался.</p>
-                </div>
-                <div>
-                  <span class="tile"><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#pointer" /></svg></span>
-                  <h3>Легко связаться с вами</h3>
-                  <p>Размещаю кнопку или форму там, где клиент готов оставить заявку. Ему не придётся искать контакты по всей странице.</p>
-                </div>
-                <div>
-                  <span class="tile"><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#phone" /></svg></span>
-                  <h3>Удобно и с телефона</h3>
-                  <p>Для телефона делаю текст крупнее, а между кнопками оставляю достаточно места, чтобы легко попасть по нужной.</p>
+                  <h3>Сразу понятна польза</h3>
+                  <p>На первом экране объясняю, кому подходит ваша услуга и какой результат получит клиент.</p>
                 </div>
                 <div>
                   <span class="tile"><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#layers" /></svg></span>
-                  <h3>Сайт готов к продвижению</h3>
-                  <p>Готовлю заголовки и описания для поисковиков. Добавляю обложку, чтобы ссылка красиво выглядела в соцсетях и мессенджерах.</p>
+                  <h3>Видно качество работы</h3>
+                  <p>Для фотографа соберу галерею по видам съёмки, а для мастера покажу фотографии до и после ремонта.</p>
+                </div>
+                <div>
+                  <span class="tile"><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#phone" /></svg></span>
+                  <h3>Удобно сравнить варианты</h3>
+                  <p>Покажу, что входит в каждую услугу и как меняется цена. Разницу будет видно даже на небольшом экране.</p>
+                </div>
+                <div>
+                  <span class="tile"><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#pointer" /></svg></span>
+                  <h3>Легко сделать первый шаг</h3>
+                  <p>Рядом с услугой размещу то, что нужно клиенту в этот момент — расчёт цены, выбор даты или кнопку для связи.</p>
                 </div>
               </div>
             </section>
@@ -168,28 +98,173 @@
             <section class="scope split" aria-labelledby="scope-title">
               <div class="lead">
                 <h2 id="scope-title">Всю работу<br /> <em>беру на себя</em></h2>
-                <p>Вам не нужно искать отдельно дизайнера и программиста. <strong>Я готовлю тексты, оформляю страницу и пишу код.</strong></p>
+                <p>Вы рассказываете о своём деле и показываете материалы, которые уже есть. Я предлагаю план и согласую с вами <strong>стоимость и сроки до начала работы.</strong></p>
               </div>
               <div class="scope-list">
                 <div>
                   <h3>Структура и тексты</h3>
-                  <p>Определяю, о чём рассказать в первую очередь, и пишу текст для каждого раздела.</p>
+                  <p>Определяю порядок разделов и пишу тексты, которые отвечают на вопросы ваших клиентов.</p>
                 </div>
                 <div>
                   <h3>Дизайн</h3>
-                  <p>Продумываю, как будут выглядеть страница, фотографии и кнопки. Добавляю плавную анимацию.</p>
+                  <p>Подбираю цвета, шрифты и фотографии в стиле вашего бренда. Показываю макет до начала разработки.</p>
                 </div>
                 <div>
                   <h3>Сборка сайта</h3>
-                  <p>Пишу код, адаптирую сайт под разные экраны и подключаю нужные вам функции.</p>
+                  <p>Пишу код, адаптирую сайт под разные экраны и подключаю нужные функции.</p>
                 </div>
                 <div>
                   <h3>Проверка и запуск</h3>
-                  <p>Проверяю ссылки и формы, настраиваю SEO и помогаю опубликовать сайт на вашем домене.</p>
+                  <p>Проверяю формы и ссылки, готовлю сайт для поисковых систем и публикую его на вашем домене.</p>
                 </div>
               </div>
             </section>
-
+          </div>
+          <div class="portfolio">
+            <section class="hero" aria-labelledby="headline">
+              <div class="intro">
+                <div class="badge">
+                  <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#code-xml" /></svg>
+                  Веб-разработчик
+                </div>
+                <h1 id="headline">Портфолио</h1>
+                <p>
+                  Я Даниил. Создаю сайты для бизнеса и&nbsp;частных специалистов. Продумываю дизайн,
+                  пишу код и помогаю после запуска.
+                </p>
+                <a href="#projects" class="pill primary">
+                  <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#eye" /></svg>
+                  Посмотреть проекты
+                </a>
+              </div>
+              <div class="stage" aria-hidden="true">
+                <picture>
+                  <source media="(max-width: 450px) and (max-resolution: 2dppx)" srcset="/media/laptop-760.webp" />
+                  <source media="(max-width: 740px) and (max-resolution: 2dppx), (max-width: 460px) and (max-resolution: 3dppx)" srcset="/media/laptop-1152.webp" />
+                  <img src="/media/laptop-hd.webp" width="1727" height="911" fetchpriority="high" alt="" />
+                </picture>
+                <svg class="orbits" viewBox="0 0 780 352" fill="none">
+                  <g class="track one">
+                    <ellipse cx="409" cy="236" rx="340" ry="25" pathLength="100" />
+                    <ellipse cx="409" cy="236" rx="340" ry="25" pathLength="100" class="glint" />
+                  </g>
+                  <g class="track two">
+                    <ellipse cx="427" cy="206" rx="230" ry="82" pathLength="100" />
+                    <ellipse cx="427" cy="206" rx="230" ry="82" pathLength="100" class="glint" />
+                  </g>
+                </svg>
+              </div>
+            </section>
+            <section class="directions" aria-labelledby="directions-title">
+              <h2 id="directions-title">Мои <em>направления</em></h2>
+              <div>
+                <button class="pill" data-open="landing">
+                  <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#layers" /></svg>
+                  Лендинги</button
+                ><button class="pill" data-open="auto">
+                  <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#settings" /></svg>
+                  Автоматизации
+                </button>
+              </div>
+            </section>
+            <section id="projects" tabindex="-1" aria-labelledby="works">
+              <h2 id="works">Мои <em>работы</em></h2>
+              <p>6 проектов в разных нишах</p>
+              <div class="grid">
+                <a href="/oknapro/" class="card">
+                  <div class="preview">
+                    <img src="/media/oknapro.webp" srcset="/media/oknapro-sm.webp 300w, /media/oknapro.webp 560w"
+                         sizes="auto, (max-width: 740px) 28vw, 14vw" width="560" height="360"
+                         alt="Калькулятор окон рядом со сравнением профилей" loading="lazy" decoding="async" />
+                  </div>
+                  <div>
+                    <h3>ОкнаПро</h3>
+                    <p>Сравнение оконных профилей и расчёт стоимости по размерам.</p>
+                  </div>
+                  <span class="jump"
+                    ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
+                    ><span class="sr">Открыть сайт</span></span
+                  ></a
+                >
+                <a href="/logoped/" class="card">
+                  <div class="preview">
+                    <img src="/media/logoped.webp" srcset="/media/logoped-sm.webp 300w, /media/logoped.webp 560w"
+                         sizes="auto, (max-width: 740px) 28vw, 14vw" width="560" height="360"
+                         alt="Специалист показывает ребёнку речевое упражнение" loading="lazy" decoding="async" />
+                  </div>
+                  <div>
+                    <h3>Логопед-<wbr />дефектолог</h3>
+                    <p>Выбор формата занятий и запись на консультацию по календарю.</p>
+                  </div>
+                  <span class="jump"
+                    ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
+                    ><span class="sr">Открыть сайт</span></span
+                  ></a
+                >
+                <a href="/barber/" class="card">
+                  <div class="preview">
+                    <img src="/media/barber.webp" srcset="/media/barber-sm.webp 300w, /media/barber.webp 560w"
+                         sizes="auto, (max-width: 740px) 28vw, 14vw" width="560" height="360"
+                         alt="Мужская стрижка и каталог услуг на тёмном фоне" loading="lazy" decoding="async" />
+                  </div>
+                  <div>
+                    <h3>Барбершоп THE&nbsp;BARBER</h3>
+                    <p>Каталог стрижек, выбор мастера и свободного времени.</p>
+                  </div>
+                  <span class="jump"
+                    ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
+                    ><span class="sr">Открыть сайт</span></span
+                  ></a
+                >
+                <a href="/kadr/" class="card">
+                  <div class="preview">
+                    <img src="/media/kadr.webp" srcset="/media/kadr-sm.webp 300w, /media/kadr.webp 560w"
+                         sizes="auto, (max-width: 740px) 28vw, 14vw" width="560" height="360"
+                         alt="Портретная съёмка с синим и оранжевым светом" loading="lazy" decoding="async" />
+                  </div>
+                  <div>
+                    <h3>Фотограф КАДР</h3>
+                    <p>Фото и видео, сравнение пакетов и выбор времени съёмки.</p>
+                  </div>
+                  <span class="jump"
+                    ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
+                    ><span class="sr">Открыть сайт</span></span
+                  ></a
+                >
+                <a href="/pause/" class="card">
+                  <div class="preview">
+                    <img src="/media/pause.webp" srcset="/media/pause-sm.webp 300w, /media/pause.webp 560w"
+                         sizes="auto, (max-width: 740px) 28vw, 14vw" width="560" height="360"
+                         alt="Фотографии блюд и меню кафе" loading="lazy" decoding="async" />
+                  </div>
+                  <div>
+                    <h3>Кафе Pause</h3>
+                    <p>Меню с поиском, корзина для заказа и бронирование столика.</p>
+                  </div>
+                  <span class="jump"
+                    ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
+                    ><span class="sr">Открыть сайт</span></span
+                  ></a
+                >
+                <a href="/glamlife/" class="card">
+                  <div class="preview">
+                    <img src="/media/glamlife.webp" srcset="/media/glamlife-sm.webp 300w, /media/glamlife.webp 560w"
+                         sizes="auto, (max-width: 740px) 28vw, 14vw" width="560" height="360"
+                         alt="Панорама озера и домиков в сумерках" loading="lazy" decoding="async" />
+                  </div>
+                  <div>
+                    <h3>Глэмпинг GlamLife</h3>
+                    <p>Панорама со сменой времени суток, подбор домика и расчёт цены.</p>
+                  </div>
+                  <span class="jump"
+                    ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
+                    ><span class="sr">Открыть сайт</span></span
+                  ></a
+                >
+              </div>
+            </section>
+          </div>
+          <div class="story">
             <section class="process" aria-labelledby="process-title">
               <div class="lead">
                 <h2 id="process-title">Как мы <em>будем работать</em></h2>
@@ -209,110 +284,44 @@
                   <p>Проверяю сайт и с вашего одобрения публикую его. После запуска остаюсь на связи. Если возникнет вопрос, всегда отвечу и помогу разобраться.</p>
                 </li>
               </ol>
+              <a class="example to-projects" href="#projects">
+                Посмотреть проекты
+                <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-right" /></svg>
+              </a>
             </section>
           </div>
-          <section id="projects" tabindex="-1" aria-labelledby="works">
-            <h2 id="works">Мои <em>работы</em></h2>
-            <p>6 проектов в разных нишах</p>
-            <div class="grid">
-              <a href="/oknapro/" class="card">
-                <div class="preview">
-                  <img src="/media/oknapro.webp" srcset="/media/oknapro-sm.webp 300w, /media/oknapro.webp 560w"
-                       sizes="auto, (max-width: 740px) 28vw, 14vw" width="560" height="360"
-                       alt="Калькулятор окон рядом со сравнением профилей" loading="lazy" decoding="async" />
-                </div>
-                <div>
-                  <h3>ОкнаПро</h3>
-                  <p>Сравнение оконных профилей и расчёт стоимости по размерам.</p>
-                </div>
-                <span class="jump"
-                  ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
-                  ><span class="sr">Открыть сайт</span></span
-                ></a
-              >
-              <a href="/logoped/" class="card">
-                <div class="preview">
-                  <img src="/media/logoped.webp" srcset="/media/logoped-sm.webp 300w, /media/logoped.webp 560w"
-                       sizes="auto, (max-width: 740px) 28vw, 14vw" width="560" height="360"
-                       alt="Специалист показывает ребёнку речевое упражнение" loading="lazy" decoding="async" />
-                </div>
-                <div>
-                  <h3>Логопед-<wbr />дефектолог</h3>
-                  <p>Выбор формата занятий и запись на консультацию по календарю.</p>
-                </div>
-                <span class="jump"
-                  ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
-                  ><span class="sr">Открыть сайт</span></span
-                ></a
-              >
-              <a href="/barber/" class="card">
-                <div class="preview">
-                  <img src="/media/barber.webp" srcset="/media/barber-sm.webp 300w, /media/barber.webp 560w"
-                       sizes="auto, (max-width: 740px) 28vw, 14vw" width="560" height="360"
-                       alt="Мужская стрижка и каталог услуг на тёмном фоне" loading="lazy" decoding="async" />
-                </div>
-                <div>
-                  <h3>Барбершоп THE&nbsp;BARBER</h3>
-                  <p>Каталог стрижек, выбор мастера и свободного времени.</p>
-                </div>
-                <span class="jump"
-                  ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
-                  ><span class="sr">Открыть сайт</span></span
-                ></a
-              >
-              <a href="/kadr/" class="card">
-                <div class="preview">
-                  <img src="/media/kadr.webp" srcset="/media/kadr-sm.webp 300w, /media/kadr.webp 560w"
-                       sizes="auto, (max-width: 740px) 28vw, 14vw" width="560" height="360"
-                       alt="Портретная съёмка с синим и оранжевым светом" loading="lazy" decoding="async" />
-                </div>
-                <div>
-                  <h3>Фотограф КАДР</h3>
-                  <p>Фото и видео, сравнение пакетов и выбор времени съёмки.</p>
-                </div>
-                <span class="jump"
-                  ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
-                  ><span class="sr">Открыть сайт</span></span
-                ></a
-              >
-              <a href="/pause/" class="card">
-                <div class="preview">
-                  <img src="/media/pause.webp" srcset="/media/pause-sm.webp 300w, /media/pause.webp 560w"
-                       sizes="auto, (max-width: 740px) 28vw, 14vw" width="560" height="360"
-                       alt="Фотографии блюд и меню кафе" loading="lazy" decoding="async" />
-                </div>
-                <div>
-                  <h3>Кафе Pause</h3>
-                  <p>Меню с поиском, корзина для заказа и бронирование столика.</p>
-                </div>
-                <span class="jump"
-                  ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
-                  ><span class="sr">Открыть сайт</span></span
-                ></a
-              >
-              <a href="/glamlife/" class="card">
-                <div class="preview">
-                  <img src="/media/glamlife.webp" srcset="/media/glamlife-sm.webp 300w, /media/glamlife.webp 560w"
-                       sizes="auto, (max-width: 740px) 28vw, 14vw" width="560" height="360"
-                       alt="Панорама озера и домиков в сумерках" loading="lazy" decoding="async" />
-                </div>
-                <div>
-                  <h3>Глэмпинг GlamLife</h3>
-                  <p>Панорама со сменой времени суток, подбор домика и расчёт цены.</p>
-                </div>
-                <span class="jump"
-                  ><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-up-right" /></svg
-                  ><span class="sr">Открыть сайт</span></span
-                ></a
-              >
-            </div>
-          </section>
-          <h2 id="contact" aria-label="Связь со мной в Telegram">
-            <svg class="telegram" aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M20.9 3.65c.8-.31 1.49.17 1.33 1.25l-2.85 14.16c-.2 1.04-.78 1.35-1.69.88l-6.47-4.68c-.71-.51-.57-.88.01-1.43l6.09-5.73c.39-.41.11-.57-.35-.28l-8.52 5.34c-.49.31-.91.34-1.46.18l-4.7-1.46c-1.02-.32-1.01-.99.1-1.45Z"/>
+          <section id="contact" aria-label="Связь со мной в Telegram">
+            <h2>Связь <em>со мной</em></h2>
+            <svg class="telegram" aria-hidden="true" viewBox="0 0 640 224" fill="none">
+              <defs>
+                <linearGradient id="trail">
+                  <stop stop-color="#ff1327" stop-opacity="0" />
+                  <stop offset=".37" stop-color="#ff2439" />
+                  <stop offset="1" stop-color="#ff7880" />
+                </linearGradient>
+                <linearGradient id="paper" x2=".45" y2="1">
+                  <stop stop-color="white" offset=".28" />
+                  <stop stop-color="#ffebeb" offset=".62" />
+                  <stop stop-color="#ff6978" offset="1" />
+                </linearGradient>
+                <linearGradient id="crease" x2=".75" y2=".6">
+                  <stop stop-color="#8f0011" />
+                  <stop offset="1" stop-color="#ff394b" />
+                </linearGradient>
+              </defs>
+              <g class="flight">
+                <path id="loop" d="M2 142C137 81 208 208 310 153C392 109 316 52 287 98C249 158 384 195 480 126" stroke="url(#trail)" stroke-width="2.5" pathLength="100" />
+                <use href="#loop" stroke-dasharray="6 94" class="spark" />
+              </g>
+              <g class="plane">
+                <path d="M435 105L588 39L478 122Z" fill="url(#paper)" />
+                <path d="M478 122L588 39L492 165Z" fill="url(#crease)" />
+                <path d="M492 165L503 132L524 140Z" fill="#ffb5bc" />
+                <path d="M503 132L588 39L560 174Z" fill="url(#paper)" />
+                <path d="M435 105L588 39L560 174M503 132L588 39" stroke="white" stroke-width="1.25" />
+              </g>
             </svg>
-            <span>Связь <em>со мной</em></span>
-          </h2>
+          </section>
         </main>
         <footer>
           <a class="brand" href="#home" aria-label="DC. Daniil Codex, в начало"

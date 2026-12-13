@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="320" viewBox="0 0 540 320" fill="none">
+  <defs>
+    <linearGradient id="glass" x2="0.8" y2="1">
+      <stop stop-color="#433437"/>
+      <stop offset=".35" stop-color="#161317"/>
+      <stop offset=".72" stop-color="#09090b"/>
+      <stop offset="1" stop-color="#391014"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".95" y2=".6">
+      <stop stop-color="#fff"/>
+      <stop offset=".35" stop-color="#ff9499"/>
+      <stop offset=".68" stop-color="#76343b"/>
+      <stop offset="1" stop-color="#ff3546"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ff1128" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#e10317" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="light" x="-.6" y="-.6" width="2.2" height="2.2">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <rect id="pane" width="326" height="194" rx="18"/>
+    <path id="code" d="M126 83l-36 29 36 29m74-58 36 29-36 29m-23-76-28 94" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <ellipse cx="288" cy="170" rx="245" ry="148" fill="url(#glow)"/>
+  <g transform="matrix(1 -.124 .17 1 77 89)">
+    <use href="#pane" x="60" y="28" fill="#260608" stroke="#ab1321" stroke-width="1.5"/>
+    <use href="#pane" x="34" y="17" stroke="#ff0d26" stroke-width="6" filter="url(#light)"/>
+    <use href="#pane" x="31" y="15" fill="#630312" stroke="#ff6878" stroke-width="2"/>
+    <use href="#pane" y="4" fill="#570611" stroke="#f73046" stroke-width="2"/>
+    <use href="#pane" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5"/>
+    <path d="M0 37H326" stroke="#fff" stroke-opacity=".16"/>
+    <circle cx="22" cy="19" r="4" fill="#ff3445"/>
+    <circle cx="36" cy="19" r="4" fill="#b88186"/>
+    <circle cx="50" cy="19" r="4" fill="#84676b"/>
+    <path d="M228 19H304" stroke="#ffffff" stroke-opacity=".2" stroke-linecap="round" stroke-width="4"/>
+    <use href="#code" stroke="#f9031e" stroke-width="11" filter="url(#light)"/>
+    <use href="#code" stroke="#ff3544" stroke-width="7"/>
+    <use href="#code" stroke="#ffdedf" stroke-width="2"/>
+  </g>
+</svg>
