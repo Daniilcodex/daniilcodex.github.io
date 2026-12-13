@@ -31,8 +31,8 @@
     <link rel="preload" href="/oknapro/assets/cyrillic.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/oknapro/assets/latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="apple-touch-icon" sizes="180x180" href="/media/apple-touch-icon.png" />
-    <link rel="stylesheet" href="/style.css?v=31157b026c1f" />
-    <script defer src="/app.js"></script>
+    <link rel="stylesheet" href="/style.css?v=7cab4691ee8b" />
+    <script defer src="/app.js?v=6f326df2a519"></script>
   </head>
   <body id="home">
     <a class="skip" href="#projects">Перейти к работам</a>
@@ -98,6 +98,48 @@
                   <source media="(max-width: 740px) and (max-resolution: 2dppx), (max-width: 460px) and (max-resolution: 3dppx)" srcset="/media/laptop-1152.webp" />
                   <img src="/media/laptop-hd.webp" width="1727" height="911" fetchpriority="high" alt="" />
                 </picture>
+                <svg class="screen-waves" viewBox="0 0 1152 608" fill="none">
+                  <defs>
+                    <clipPath id="screen-bottom">
+                      <path d="M313 264H805L791 395L299 369Z"/>
+                    </clipPath>
+                    <linearGradient id="screen-night" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="264" y2="395">
+                      <stop stop-color="#130105" stop-opacity="0"/>
+                      <stop offset=".09" stop-color="#1b0107"/>
+                      <stop offset=".52" stop-color="#42000e"/>
+                      <stop offset="1" stop-color="#1e0008"/>
+                    </linearGradient>
+                    <linearGradient id="screen-fire" gradientUnits="userSpaceOnUse" x1="0" x2="420" spreadMethod="repeat">
+                      <stop stop-color="#ff132c"/>
+                      <stop offset=".32" stop-color="#ff5367"/>
+                      <stop offset=".5" stop-color="#ffeaeb"/>
+                      <stop offset=".7" stop-color="#ff4255"/>
+                      <stop offset="1" stop-color="#ff132c"/>
+                    </linearGradient>
+                    <path id="sine" d="M-210 0q105 -66 210 0t210 0 210 0 210 0 210 0 210 0 210 0 210 0"/>
+                    <path id="ribbon" d="M-210 0q105 -66 210 0t210 0 210 0 210 0 210 0 210 0 210 0 210 0
+                      q-105 -30 -210 0t-210 0 -210 0 -210 0 -210 0 -210 0 -210 0 -210 0Z"/>
+                    <g id="light-wave">
+                      <use href="#ribbon" fill="#ff002a" opacity=".26"/>
+                      <use href="#sine" stroke="#ff0d32" stroke-width="8" opacity=".72"/>
+                      <use href="#sine" stroke="url(#screen-fire)" stroke-width="3"/>
+                    </g>
+                  </defs>
+                  <g clip-path="url(#screen-bottom)">
+                    <path d="M290 264H810V400H290Z" fill="url(#screen-night)"/>
+                    <g transform="matrix(1 .05 0 1 0 290)">
+                      <g transform="translate(78 1) scale(1.05 .87)" opacity=".75">
+                        <use class="wave wave-far" href="#light-wave"/>
+                      </g>
+                      <g transform="translate(5 42) scale(.93 .76)" opacity=".77">
+                        <use class="wave wave-low" href="#light-wave"/>
+                      </g>
+                      <g transform="translate(145 19)">
+                        <use class="wave" href="#light-wave"/>
+                      </g>
+                    </g>
+                  </g>
+                </svg>
                 <svg class="orbits" viewBox="0 0 780 352" fill="none">
                   <g class="track one">
                     <ellipse cx="409" cy="236" rx="340" ry="25" pathLength="100" />
@@ -351,22 +393,54 @@
               </div>
               <ol class="steps">
                 <li>
+                  <span class="step-icon" aria-hidden="true">
+                    <svg class="icon" viewBox="0 0 48 48">
+                      <path d="M19 31v2a4 4 0 0 0 4 4h10l9 6v-8a5 5 0 0 0 2-4V19a4 4 0 0 0-4-4h-5"/>
+                      <path stroke="white" d="M10 6h19a5 5 0 0 1 5 5v13a5 5 0 0 1-5 5H16L5 36V11a5 5 0 0 1 5-5Z"/>
+                      <g class="typing" fill="currentColor" stroke="none">
+                        <circle cx="12" cy="18" r="2.2"/>
+                        <circle cx="19.5" cy="18" r="2.2"/>
+                        <circle cx="27" cy="18" r="2.2"/>
+                      </g>
+                    </svg>
+                  </span>
                   <h3>Обсуждаем задачу</h3>
                   <p>Вы рассказываете о своём деле и о том, каким видите сайт. Вместе определяем, что на нём будет, собираем материалы и согласуем сроки и стоимость.</p>
                 </li>
                 <li>
+                  <span class="step-icon" aria-hidden="true">
+                    <svg class="icon" viewBox="0 0 48 48">
+                      <rect x="4" y="6" width="40" height="36" rx="5"/>
+                      <path d="M4 15h40M10 10.5h.3m4.7 0h.3"/>
+                      <g class="coding" stroke="white">
+                        <path d="m17 23-6 5 6 5"/>
+                        <path d="m31 23 6 5-6 5"/>
+                      </g>
+                      <path class="slash" d="m26 21-4 14" pathLength="1"/>
+                    </svg>
+                  </span>
                   <h3>Разрабатываю сайт</h3>
                   <p>Показываю вам дизайн и рабочие версии сайта. Советуюсь с вами по ходу разработки и вношу согласованные правки.</p>
                 </li>
                 <li>
+                  <span class="step-icon" aria-hidden="true">
+                    <svg class="icon" viewBox="0 0 48 48">
+                      <g class="launch">
+                        <path d="m16 20-7 1-6 7 11 1m14 3-1 7-7 6-1-11"/>
+                        <path stroke="white" d="M12 27C21 9 32 4 44 4c0 12-5 23-23 32Z"/>
+                        <circle cx="31" cy="17" r="4.3"/>
+                        <path class="exhaust" d="m11 33-4 4m8 0-6 6" pathLength="1"/>
+                      </g>
+                    </svg>
+                  </span>
                   <h3>Запускаю и поддерживаю</h3>
                   <p>Проверяю сайт и с вашего одобрения публикую его. После запуска остаюсь на связи. Если возникнет вопрос, всегда отвечу и помогу разобраться.</p>
                 </li>
               </ol>
             </section>
           </div>
-          <section id="contact" aria-label="Связь со мной в Telegram">
-            <h2><span>Связь</span> <em>со мной</em></h2>
+          <section id="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title"><span>Связь</span> <em>со мной</em></h2>
             <svg class="telegram" aria-hidden="true" viewBox="0 0 640 224" fill="none">
               <defs>
                 <linearGradient id="trail">
@@ -396,6 +470,30 @@
                 <path d="M435 105L588 39L560 174M503 132L588 39" stroke="white" stroke-width="1.25" />
               </g>
             </svg>
+            <address class="contact-list">
+              <a href="tel:+79006075934">
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M8.2 3.3 10 7.7a2 2 0 0 1-.5 2.2l-1.6 1.4a15 15 0 0 0 4.8 4.8l1.4-1.6a2 2 0 0 1 2.2-.5l4.4 1.8a2 2 0 0 1 1.2 2.1l-.5 2.5a2 2 0 0 1-2.2 1.5A19.5 19.5 0 0 1 2.1 4.8a2 2 0 0 1 1.5-2.2l2.5-.5a2 2 0 0 1 2.1 1.2Z"/>
+                </svg>
+                <span>+7 900 607-59-34</span>
+                <small>Звонки с 10:00 до 20:00 МСК</small>
+              </a>
+              <a href="mailto:daniilcodex@gmail.com">
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <rect x="2" y="4" width="20" height="16" rx="3"/>
+                  <path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/>
+                </svg>
+                <span>daniilcodex@gmail.com</span>
+                <small>Написать на почту</small>
+              </a>
+              <div class="telegram-slot">
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M21.5 3 2 11l7 2.5L11 20l3-3.5L18.5 20ZM9 13.5l8-6-6 7 3 2"/>
+                </svg>
+                <span>Telegram</span>
+                <small>Скоро</small>
+              </div>
+            </address>
           </section>
         </main>
         <footer>
