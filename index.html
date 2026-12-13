@@ -113,7 +113,64 @@
                   <h2 id="offer-title"><span>Один человек,</span><br /> <em>один проект</em></h2>
                   <p>Вы обсуждаете сайт напрямую со мной. Я пишу тексты, создаю дизайн и запускаю сайт. Вам не придётся искать других специалистов и объяснять каждому задачу заново.</p>
                 </div>
-                <img src="/media/approach.svg" width="540" height="320" alt="" decoding="async" />
+                <svg class="code-panel" aria-hidden="true" width="540" height="320" viewBox="0 0 540 320" fill="none">
+                  <defs>
+                    <linearGradient id="reflection" x1="0" x2="1" y1="0" y2=".34">
+                      <stop stop-color="#fff" stop-opacity="0"/>
+                      <stop offset=".52" stop-color="#fff" stop-opacity=".14"/>
+                      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+                    </linearGradient>
+                    <clipPath id="screen"><use href="#pane"/></clipPath>
+                    <linearGradient id="glass" x2="0.8" y2="1">
+                      <stop stop-color="#433437"/>
+                      <stop offset=".35" stop-color="#161317"/>
+                      <stop offset=".72" stop-color="#09090b"/>
+                      <stop offset="1" stop-color="#391014"/>
+                    </linearGradient>
+                    <linearGradient id="edge" x2=".95" y2=".6">
+                      <stop stop-color="#fff"/>
+                      <stop offset=".35" stop-color="#ff9499"/>
+                      <stop offset=".68" stop-color="#76343b"/>
+                      <stop offset="1" stop-color="#ff3546"/>
+                    </linearGradient>
+                    <radialGradient id="glow">
+                      <stop stop-color="#ff1128" stop-opacity=".5"/>
+                      <stop offset="1" stop-color="#e10317" stop-opacity="0"/>
+                    </radialGradient>
+                    <filter id="light" x="-.6" y="-.6" width="2.2" height="2.2">
+                      <feGaussianBlur stdDeviation="7"/>
+                    </filter>
+                    <rect id="pane" pathLength="100" width="326" height="194" rx="18"/>
+                    <path id="code" pathLength="300" d="M126 83l-36 29 36 29m74-58 36 29-36 29m-23-76-28 94" stroke-linecap="round" stroke-linejoin="round"/>
+                  </defs>
+                  <ellipse class="aura" cx="288" cy="170" rx="245" ry="148" fill="url(#glow)"/>
+                  <g transform="matrix(1 -.124 .17 1 77 89)">
+                    <g class="back">
+                      <use href="#pane" x="60" y="28" fill="#260608" stroke="#ab1321" stroke-width="1.5"/>
+                      <use href="#pane" class="rim" x="60" y="28" stroke="#ff5464" stroke-width="2" stroke-dasharray="7 93"/>
+                    </g>
+                    <g class="middle">
+                      <use href="#pane" class="aura" x="34" y="17" stroke="#ff0d26" stroke-width="6" filter="url(#light)"/>
+                      <use href="#pane" x="31" y="15" fill="#630312" stroke="#ff6878" stroke-width="2"/>
+                    </g>
+                    <g class="front">
+                      <use href="#pane" y="4" fill="#570611" stroke="#f73046" stroke-width="2"/>
+                      <use href="#pane" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5"/>
+                      <use href="#pane" class="rim" stroke="#fff1ee" stroke-width="2.2" stroke-dasharray="4 96" stroke-linecap="round"/>
+                      <path d="M0 37H326" stroke="#fff" stroke-opacity=".16"/>
+                      <circle class="signal" cx="22" cy="19" r="4" fill="#ff3445"/>
+                      <circle class="signal" cx="36" cy="19" r="4" fill="#b88186"/>
+                      <circle class="signal" cx="50" cy="19" r="4" fill="#84676b"/>
+                      <path d="M228 19H304" stroke="#ffffff" stroke-opacity=".2" stroke-linecap="round" stroke-width="4"/>
+                      <use href="#code" class="aura" stroke="#f9031e" stroke-width="11" filter="url(#light)"/>
+                      <use href="#code" stroke="#ff3544" stroke-width="7"/>
+                      <use href="#code" class="bracket" stroke="#ffebea" stroke-dasharray="100 100" stroke-width="2.5"/>
+                      <g clip-path="url(#screen)">
+                        <path class="scan" opacity="0" d="M66 0H178L112 194H0Z" fill="url(#reflection)"/>
+                      </g>
+                    </g>
+                  </g>
+                </svg>
               </section>
 
               <section class="benefits" aria-labelledby="benefits-title">
