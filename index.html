@@ -45,7 +45,10 @@
           >
           <nav aria-label="Основное меню" id="nav">
             <a href="#home" aria-current="location">Главная</a>
-            <a href="#approach">Подход</a>
+            <a href="#approach">
+              <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#compass" /></svg>
+              Подход
+            </a>
             <a href="#projects">Проекты</a>
             <button data-open="skills">Навыки</button>
             <button data-open="about">Обо мне</button>
@@ -57,69 +60,6 @@
           </button>
         </header>
         <main>
-          <div class="story" id="approach" tabindex="-1" aria-labelledby="offer-title" role="region">
-            <section id="offer">
-              <div class="lead">
-                <h2 id="offer-title">Один человек,<br /> <em>один проект</em></h2>
-                <p>Вы обсуждаете сайт напрямую со мной. Я пишу тексты, создаю дизайн и запускаю сайт. Вам не придётся искать других специалистов и объяснять каждому задачу заново.</p>
-              </div>
-              <img src="/media/approach.svg" width="540" height="320" alt="" decoding="async" />
-            </section>
-
-            <section class="benefits" aria-labelledby="benefits-title">
-              <div class="lead">
-                <h2 id="benefits-title">Почему клиенты <em>выбирают вас</em></h2>
-                <p>Показываю, чем вы отличаетесь от конкурентов. Подбираю примеры, по которым посетитель сразу поймёт, что вы можете для него сделать.</p>
-              </div>
-              <div class="benefit-list">
-                <div>
-                  <span class="tile"><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#focus" /></svg></span>
-                  <h3>Сразу понятна польза</h3>
-                  <p>На первом экране объясняю, кому подходит ваша услуга и какой результат получит клиент.</p>
-                </div>
-                <div>
-                  <span class="tile"><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#layers" /></svg></span>
-                  <h3>Видно качество работы</h3>
-                  <p>Для фотографа соберу галерею по видам съёмки, а для мастера покажу фотографии до и после ремонта.</p>
-                </div>
-                <div>
-                  <span class="tile"><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#phone" /></svg></span>
-                  <h3>Удобно сравнить варианты</h3>
-                  <p>Покажу, что входит в каждую услугу и как меняется цена. Разницу будет видно даже на небольшом экране.</p>
-                </div>
-                <div>
-                  <span class="tile"><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#pointer" /></svg></span>
-                  <h3>Легко сделать первый шаг</h3>
-                  <p>Рядом с услугой размещу то, что нужно клиенту в этот момент — расчёт цены, выбор даты или кнопку для связи.</p>
-                </div>
-              </div>
-            </section>
-
-            <section class="scope split" aria-labelledby="scope-title">
-              <div class="lead">
-                <h2 id="scope-title">Всю работу<br /> <em>беру на себя</em></h2>
-                <p>Вы рассказываете о своём деле и показываете материалы, которые уже есть. Я предлагаю план и согласую с вами <strong>стоимость и сроки до начала работы.</strong></p>
-              </div>
-              <div class="scope-list">
-                <div>
-                  <h3>Структура и тексты</h3>
-                  <p>Определяю порядок разделов и пишу тексты, которые отвечают на вопросы ваших клиентов.</p>
-                </div>
-                <div>
-                  <h3>Дизайн</h3>
-                  <p>Подбираю цвета, шрифты и фотографии в стиле вашего бренда. Показываю макет до начала разработки.</p>
-                </div>
-                <div>
-                  <h3>Сборка сайта</h3>
-                  <p>Пишу код, адаптирую сайт под разные экраны и подключаю нужные функции.</p>
-                </div>
-                <div>
-                  <h3>Проверка и запуск</h3>
-                  <p>Проверяю формы и ссылки, готовлю сайт для поисковых систем и публикую его на вашем домене.</p>
-                </div>
-              </div>
-            </section>
-          </div>
           <div class="portfolio">
             <section class="hero" aria-labelledby="headline">
               <div class="intro">
@@ -156,19 +96,82 @@
               </div>
             </section>
             <section class="directions" aria-labelledby="directions-title">
-              <h2 id="directions-title">Мои <em>направления</em></h2>
+              <h2 id="directions-title"><span>Мои</span> <em>направления</em></h2>
               <div>
                 <button class="pill" data-open="landing">
                   <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#layers" /></svg>
-                  Лендинги</button
+                  <span>Лендинги</span></button
                 ><button class="pill" data-open="auto">
                   <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#settings" /></svg>
-                  Автоматизации
+                  <span>Автоматизации</span>
                 </button>
               </div>
             </section>
+            <div class="story" id="approach" tabindex="-1" aria-labelledby="offer-title" role="region">
+              <section id="offer">
+                <div class="lead">
+                  <h2 id="offer-title"><span>Один человек,</span><br /> <em>один проект</em></h2>
+                  <p>Вы обсуждаете сайт напрямую со мной. Я пишу тексты, создаю дизайн и запускаю сайт. Вам не придётся искать других специалистов и объяснять каждому задачу заново.</p>
+                </div>
+                <img src="/media/approach.svg" width="540" height="320" alt="" decoding="async" />
+              </section>
+
+              <section class="benefits" aria-labelledby="benefits-title">
+                <div class="lead">
+                  <h2 id="benefits-title"><span>Почему клиенты</span> <em>выбирают вас</em></h2>
+                  <p>Показываю, чем вы отличаетесь от конкурентов. Подбираю примеры, по которым посетитель сразу поймёт, что вы можете для него сделать.</p>
+                </div>
+                <div class="benefit-list">
+                  <div>
+                    <span class="tile"><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#target" /></svg></span>
+                    <h3>Сразу понятна польза</h3>
+                    <p>На первом экране объясняю, кому подходит ваша услуга и какой результат получит клиент.</p>
+                  </div>
+                  <div>
+                    <span class="tile"><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#medal" /></svg></span>
+                    <h3>Видно качество работы</h3>
+                    <p>Для фотографа соберу галерею по видам съёмки, а для мастера покажу фотографии до и после ремонта.</p>
+                  </div>
+                  <div>
+                    <span class="tile"><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#balance" /></svg></span>
+                    <h3>Удобно сравнить варианты</h3>
+                    <p>Покажу, что входит в каждую услугу и как меняется цена. Разницу будет видно даже на небольшом экране.</p>
+                  </div>
+                  <div>
+                    <span class="tile"><svg class="icon" aria-hidden="true"><use href="/media/ui.svg#rocket" /></svg></span>
+                    <h3>Легко сделать первый шаг</h3>
+                    <p>Рядом с услугой размещу то, что нужно клиенту в этот момент — расчёт цены, выбор даты или кнопку для связи.</p>
+                  </div>
+                </div>
+              </section>
+
+              <section class="scope split" aria-labelledby="scope-title">
+                <div class="lead">
+                  <h2 id="scope-title"><span>Всю работу</span><br /> <em>беру на себя</em></h2>
+                  <p>Вы рассказываете о своём деле и показываете материалы, которые уже есть. Я предлагаю план и согласую с вами <strong>стоимость и сроки до начала работы.</strong></p>
+                </div>
+                <div class="scope-list">
+                  <div>
+                    <h3>Структура и тексты</h3>
+                    <p>Определяю порядок разделов и пишу тексты, которые отвечают на вопросы ваших клиентов.</p>
+                  </div>
+                  <div>
+                    <h3>Дизайн</h3>
+                    <p>Подбираю цвета, шрифты и фотографии в стиле вашего бренда. Показываю макет до начала разработки.</p>
+                  </div>
+                  <div>
+                    <h3>Сборка сайта</h3>
+                    <p>Пишу код, адаптирую сайт под разные экраны и подключаю нужные функции.</p>
+                  </div>
+                  <div>
+                    <h3>Проверка и запуск</h3>
+                    <p>Проверяю формы и ссылки, готовлю сайт для поисковых систем и публикую его на вашем домене.</p>
+                  </div>
+                </div>
+              </section>
+            </div>
             <section id="projects" tabindex="-1" aria-labelledby="works">
-              <h2 id="works">Мои <em>работы</em></h2>
+              <h2 id="works"><span>Мои</span> <em>работы</em></h2>
               <p>6 проектов в разных нишах</p>
               <div class="grid">
                 <a href="/oknapro/" class="card">
@@ -267,7 +270,7 @@
           <div class="story">
             <section class="process" aria-labelledby="process-title">
               <div class="lead">
-                <h2 id="process-title">Как мы <em>будем работать</em></h2>
+                <h2 id="process-title"><span>Как мы</span> <em>будем работать</em></h2>
                 <p>На каждом этапе мы на связи. Вы видите, как идёт работа, и можете предложить изменения до запуска.</p>
               </div>
               <ol class="steps">
@@ -284,14 +287,10 @@
                   <p>Проверяю сайт и с вашего одобрения публикую его. После запуска остаюсь на связи. Если возникнет вопрос, всегда отвечу и помогу разобраться.</p>
                 </li>
               </ol>
-              <a class="example to-projects" href="#projects">
-                Посмотреть проекты
-                <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#arrow-right" /></svg>
-              </a>
             </section>
           </div>
           <section id="contact" aria-label="Связь со мной в Telegram">
-            <h2>Связь <em>со мной</em></h2>
+            <h2><span>Связь</span> <em>со мной</em></h2>
             <svg class="telegram" aria-hidden="true" viewBox="0 0 640 224" fill="none">
               <defs>
                 <linearGradient id="trail">
@@ -337,7 +336,7 @@
         <button class="close" aria-label="Закрыть">
           <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#x" /></svg>
         </button>
-        <h2 id="skills-title">Мои <em>навыки</em></h2>
+        <h2 id="skills-title"><span>Мои</span> <em>навыки</em></h2>
         <h3>Создаю сайты с нуля</h3>
         <p>
           Продумываю дизайн для телефона и компьютера, пишу код и добавляю плавную анимацию.
@@ -362,7 +361,7 @@
         <button class="close" aria-label="Закрыть">
           <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#x" /></svg>
         </button>
-        <h2 id="about-title">Обо <em>мне</em></h2>
+        <h2 id="about-title"><span>Обо</span> <em>мне</em></h2>
         <p>
           Меня зовут Даниил. Я разрабатываю сайты для специалистов и малого бизнеса. В каждом проекте
           начинаю с действия, ради которого человек заходит на сайт. Для кафе это выбор блюда, для
@@ -384,7 +383,7 @@
         <button class="close" aria-label="Закрыть">
           <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#x" /></svg>
         </button>
-        <h2 id="landing-title">Лендинги</h2>
+        <h2 id="landing-title"><span>Лендинги</span></h2>
         <p>
           Соберу на одной странице предложение, примеры работ, цены и ответы на вопросы. Посетитель
           сможет сразу перейти к расчёту или записи.
@@ -402,7 +401,7 @@
         <button class="close" aria-label="Закрыть">
           <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#x" /></svg>
         </button>
-        <h2 id="auto-title">Автоматизации</h2>
+        <h2 id="auto-title"><span>Автоматизации</span></h2>
         <p>
           Помогу сократить ручную работу с заявками. Можно показать свободное время, рассчитать стоимость
           заказа или собрать записи в одной панели.
@@ -423,7 +422,7 @@
         <button class="close" aria-label="Закрыть">
           <svg class="icon" aria-hidden="true"><use href="/media/ui.svg#x" /></svg>
         </button>
-        <h2 id="terms-title">Условия <em>работы</em></h2>
+        <h2 id="terms-title"><span>Условия</span> <em>работы</em></h2>
         <p>
           Я Даниил, веб-разработчик Daniil Codex. Проектирую, разрабатываю и запускаю сайты, подключаю
           интеграции и помогаю после запуска.

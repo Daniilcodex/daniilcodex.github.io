@@ -22,15 +22,29 @@
   <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
   <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
 </symbol>
-<symbol id="focus" viewBox="0 0 24 24">
-  <path d="M3 8V5a2 2 0 0 1 2-2h3m8 0h3a2 2 0 0 1 2 2v3m0 8v3a2 2 0 0 1-2 2h-3m-8 0H5a2 2 0 0 1-2-2v-3m4-4h10" />
+<symbol id="compass" viewBox="0 0 24 24">
+  <circle cx="12" cy="12" r="10"/>
+  <path d="m16.7 7.3-2.85 6.55-6.55 2.85 2.85-6.55Z"/>
 </symbol>
-<symbol id="pointer" viewBox="0 0 24 24">
-  <path d="M3 3.5 21 11l-7.5 2.5L11 21 3 3.5Z" />
+<symbol id="target" viewBox="0 0 48 48">
+  <path d="M37.5 22A16.5 16.5 0 1 1 26 10.5M30.5 24a9.5 9.5 0 1 1-7-7"/>
+  <path stroke="white" d="M21 26 39 8m-8 8 1-7 7-6v6h6l-7 6Z"/>
+  <circle cx="21" cy="26" r="1.7" fill="white" stroke="none"/>
 </symbol>
-<symbol id="phone" viewBox="0 0 24 24">
-  <rect x="5.5" y="2" width="13" height="20" rx="2.5" />
-  <path d="M11.5 18.5h1" />
+<symbol id="medal" viewBox="0 0 48 48">
+  <path d="m14 29-4 14 8-3 5 5 2-11m9-5 4 14-8-3-4 5-2-9"/>
+  <circle cx="24" cy="19" r="15" fill="#260d13"/>
+  <path stroke="white" d="m24 10 2.8 5.8 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2-4.5-4.4 6.2-.9Z"/>
+</symbol>
+<symbol id="balance" viewBox="0 0 48 48">
+  <path stroke="white" d="M24 5v35m-9 1h18M6 14l36-5"/>
+  <path d="m11 14-8 17h16Zm26-4-8 17h16ZM3 31c2 6 14 6 16 0m10-4c2 6 14 6 16 0"/>
+  <circle cx="24" cy="11.5" r="3" fill="#22090e"/>
+</symbol>
+<symbol id="rocket" viewBox="0 0 48 48">
+  <path d="m16 20-7 1-6 7 11 1m14 3-1 7-7 6-1-11M11 33l-4 4m8 0-5 5"/>
+  <path stroke="white" d="M12 27C21 9 32 4 44 4c0 12-5 23-23 32Z"/>
+  <circle cx="31" cy="17" r="4.3"/>
 </symbol>
 <symbol id="settings" viewBox="0 0 24 24">
   <path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" />
